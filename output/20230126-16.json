@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MUĞLA",
+        "district": "BODRUM",
+        "neighborhood_village": "GÖLTÜRKBÜKÜ",
+        "block": "104",
+        "parcel": "2-A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7931",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.408671755106003,
+              37.12494257691546
+            ],
+            [
+              27.40865825133193,
+              37.124731942797666
+            ],
+            [
+              27.408651813835995,
+              37.124724032982186
+            ],
+            [
+              27.40859704833541,
+              37.124744069332806
+            ],
+            [
+              27.408571672772407,
+              37.12475863677651
+            ],
+            [
+              27.408601222660728,
+              37.124833998466876
+            ],
+            [
+              27.408629181304185,
+              37.124906401155705
+            ],
+            [
+              27.408671755106003,
+              37.12494257691546
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 0,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "MUĞLA",
+        "district": "BODRUM",
+        "neighborhood_village": "GÖLTÜRKBÜKÜ",
+        "block": "104",
+        "parcel": "2-A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.408671755106003,
+          37.12494257691546
+        ]
+      }
+    }
+  ]
+}

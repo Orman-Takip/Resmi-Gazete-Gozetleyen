@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "DERİNCE",
+        "neighborhood_village": "ÇINARLI",
+        "block": "N/A",
+        "parcel": "N/A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7932",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.842842268346214,
+              40.804345685655655
+            ],
+            [
+              29.842395135116337,
+              40.804549487857905
+            ],
+            [
+              29.842295343852335,
+              40.8048033807767
+            ],
+            [
+              29.84313451067895,
+              40.80504810819851
+            ],
+            [
+              29.843447507363678,
+              40.80413282124845
+            ],
+            [
+              29.84306424848355,
+              40.8037848901103
+            ],
+            [
+              29.842654666469052,
+              40.80429806401508
+            ],
+            [
+              29.842842268346214,
+              40.804345685655655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 0,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "KOCAELİ",
+        "district": "DERİNCE",
+        "neighborhood_village": "ÇINARLI",
+        "block": "N/A",
+        "parcel": "N/A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.842842268346214,
+          40.804345685655655
+        ]
+      }
+    }
+  ]
+}

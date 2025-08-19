@@ -1,0 +1,293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "İHSANGAZİ",
+        "neighborhood_village": "AKKİRPİ",
+        "block": "ALAN_A",
+        "parcel": "101/2 Parselin Kısmi",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.52161952998995,
+              41.279019870309554
+            ],
+            [
+              33.521725680854956,
+              41.27680652918797
+            ],
+            [
+              33.520060133831464,
+              41.27690581743084
+            ],
+            [
+              33.518235595869506,
+              41.27750273656844
+            ],
+            [
+              33.518261180596056,
+              41.277809843057454
+            ],
+            [
+              33.51829332647781,
+              41.278010851084176
+            ],
+            [
+              33.518182109289384,
+              41.27837619993532
+            ],
+            [
+              33.51815879849268,
+              41.27877915054852
+            ],
+            [
+              33.518261298884454,
+              41.2793789057773
+            ],
+            [
+              33.518331295431985,
+              41.27955129022533
+            ],
+            [
+              33.51846177884076,
+              41.27956907112686
+            ],
+            [
+              33.51858947833778,
+              41.279627203007436
+            ],
+            [
+              33.518794269556,
+              41.27971344047298
+            ],
+            [
+              33.51889877859857,
+              41.279767174437666
+            ],
+            [
+              33.51898316700991,
+              41.279827391958975
+            ],
+            [
+              33.51906575000836,
+              41.27990076361425
+            ],
+            [
+              33.519131308733975,
+              41.27996466758187
+            ],
+            [
+              33.5196301872399,
+              41.28039407572087
+            ],
+            [
+              33.51965987132911,
+              41.280615083586895
+            ],
+            [
+              33.520182766662785,
+              41.280730856476836
+            ],
+            [
+              33.52082828248123,
+              41.280385240070025
+            ],
+            [
+              33.520646013942674,
+              41.27940884435134
+            ],
+            [
+              33.52161952998995,
+              41.279019870309554
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "İHSANGAZİ",
+        "neighborhood_village": "AKKİRPİ",
+        "block": "ALAN_B",
+        "parcel": "101/2 Parselin Kısmi",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.521908829634114,
+              41.28658185934012
+            ],
+            [
+              33.524723077408034,
+              41.28537493747363
+            ],
+            [
+              33.52421836085268,
+              41.284926039475444
+            ],
+            [
+              33.52230100595555,
+              41.28386137085987
+            ],
+            [
+              33.521486348591004,
+              41.281796992437336
+            ],
+            [
+              33.521088424094,
+              41.281501927623026
+            ],
+            [
+              33.51997543266754,
+              41.281588087424566
+            ],
+            [
+              33.51929486205355,
+              41.28204604877648
+            ],
+            [
+              33.519455453227785,
+              41.28295474282277
+            ],
+            [
+              33.520134058709075,
+              41.283495979233656
+            ],
+            [
+              33.5202213635341,
+              41.28393768812152
+            ],
+            [
+              33.520130960782595,
+              41.284052899413645
+            ],
+            [
+              33.51942175830061,
+              41.28388385225884
+            ],
+            [
+              33.51921595867958,
+              41.28400345522445
+            ],
+            [
+              33.51904603438104,
+              41.28417647071795
+            ],
+            [
+              33.51927645719751,
+              41.284572874374206
+            ],
+            [
+              33.518511637126025,
+              41.28476729954311
+            ],
+            [
+              33.518846412041015,
+              41.28539256940757
+            ],
+            [
+              33.519026717422065,
+              41.285745799393936
+            ],
+            [
+              33.51863769455679,
+              41.2863655067121
+            ],
+            [
+              33.51688992589273,
+              41.28663574807626
+            ],
+            [
+              33.51982939557218,
+              41.287026257790956
+            ],
+            [
+              33.520865679425626,
+              41.28715996730421
+            ],
+            [
+              33.5219041352981,
+              41.28738595002781
+            ],
+            [
+              33.52314124489039,
+              41.28658130776116
+            ],
+            [
+              33.521908829634114,
+              41.28658185934012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 0,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "KASTAMONU",
+        "district": "İHSANGAZİ",
+        "neighborhood_village": "AKKİRPİ",
+        "block": "ALAN_A",
+        "parcel": "101/2 Parselin Kısmi",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.52161952998995,
+          41.279019870309554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 1,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "KASTAMONU",
+        "district": "İHSANGAZİ",
+        "neighborhood_village": "AKKİRPİ",
+        "block": "ALAN_B",
+        "parcel": "101/2 Parselin Kısmi",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.521908829634114,
+          41.28658185934012
+        ]
+      }
+    }
+  ]
+}

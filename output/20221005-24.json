@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SİNOP",
+        "district": "DURAĞAN",
+        "neighborhood_village": "YENİKÖY",
+        "block": 101,
+        "parcel": 1,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Point order inferred from sequential listing in coordinate table as no explicit area summary table with point order was provided.",
+        "transformed": true,
+        "original_epsg": 7934,
+        "target_epsg": 4326
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [35.007098315322565, 41.369251612544346],
+            [35.00684901668078, 41.369116203683],
+            [35.006687487357794, 41.36904899104701],
+            [35.0064163319906, 41.36937610211266],
+            [35.00620329879032, 41.369661576333236],
+            [35.00591169068716, 41.369573160457406],
+            [35.00581436648864, 41.36968513827014],
+            [35.00595102631293, 41.36983146148716],
+            [35.00560510839506, 41.37019339999489],
+            [35.00571045386468, 41.37058300784285],
+            [35.00561772709861, 41.370840347815836],
+            [35.005414063723386, 41.37117713352761],
+            [35.00593028968914, 41.371421277593576],
+            [35.006131492214536, 41.37152088776028],
+            [35.00626570452051, 41.37201681003979],
+            [35.006346878171186, 41.372110160938846],
+            [35.00677556045972, 41.3726332056444],
+            [35.006862397662644, 41.37266078671401],
+            [35.00695557035224, 41.37276693620659],
+            [35.006926447264895, 41.372960628387155],
+            [35.007017546063466, 41.373038127597866],
+            [35.00719964193932, 41.372948309504004],
+            [35.0070721387895, 41.37283592141699],
+            [35.00702782802727, 41.37278646791578],
+            [35.00730336204256, 41.37263595944785],
+            [35.00771244614513, 41.3725223474539],
+            [35.00806054222327, 41.372465562976636],
+            [35.0083385284891, 41.37235009823927],
+            [35.008556236022294, 41.37233927877584],
+            [35.008929618897014, 41.37265601034446],
+            [35.009146721194114, 41.372574864262255],
+            [35.008991254249025, 41.372406773595344],
+            [35.00834198672815, 41.371760373961436],
+            [35.00757769805163, 41.37098350287095],
+            [35.00709395966397, 41.37066212309269],
+            [35.00643662654533, 41.37030535765743],
+            [35.00614909921063, 41.370262027278756],
+            [35.007098315322565, 41.369251612544346]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 0,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "SİNOP",
+        "district": "DURAĞAN",
+        "neighborhood_village": "YENİKÖY",
+        "block": 101,
+        "parcel": 1,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Point order inferred from sequential listing in coordinate table as no explicit area summary table with point order was provided."
+      },
+      "geometry": {
+        "coordinates": [35.007098315322565, 41.369251612544346],
+        "type": "Point"
+      }
+    }
+  ]
+}

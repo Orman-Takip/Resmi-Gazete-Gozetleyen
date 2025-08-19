@@ -1,0 +1,737 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "NALLIHAN",
+        "neighborhood_village": "ATATÜRK",
+        "block": null,
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.36844422097231,
+              40.184737193792884
+            ],
+            [
+              34.36844825739172,
+              40.184786135860605
+            ],
+            [
+              34.36841778625604,
+              40.18481234180864
+            ],
+            [
+              34.36789658155132,
+              40.184941156888016
+            ],
+            [
+              34.36785698838044,
+              40.184975035087795
+            ],
+            [
+              34.367847519649224,
+              40.185035573722125
+            ],
+            [
+              34.367920419149044,
+              40.18513413268956
+            ],
+            [
+              34.36818363791872,
+              40.18536642486535
+            ],
+            [
+              34.36823657125052,
+              40.18546467929419
+            ],
+            [
+              34.368270778406014,
+              40.18581134592841
+            ],
+            [
+              34.3682269367682,
+              40.185832486698345
+            ],
+            [
+              34.36809161524719,
+              40.185835527050145
+            ],
+            [
+              34.36717750343225,
+              40.185010259204574
+            ],
+            [
+              34.36711245104022,
+              40.18495159139584
+            ],
+            [
+              34.36800781660698,
+              40.184762074224714
+            ],
+            [
+              34.36844422097231,
+              40.184737193792884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "BEYPAZARI",
+        "neighborhood_village": "SARAY",
+        "block": "EK16-1",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.083398436483364,
+              40.40866318814338
+            ],
+            [
+              32.08293705350532,
+              40.40861389919817
+            ],
+            [
+              32.082948458806946,
+              40.408546089137374
+            ],
+            [
+              32.0828014370521,
+              40.4085286231725
+            ],
+            [
+              32.082769755733,
+              40.40868416482019
+            ],
+            [
+              32.082226996333354,
+              40.40859898939793
+            ],
+            [
+              32.08201590461192,
+              40.40858893855765
+            ],
+            [
+              32.08206112909163,
+              40.408373168634945
+            ],
+            [
+              32.08175983416749,
+              40.408343129629095
+            ],
+            [
+              32.08178840818056,
+              40.40818234046089
+            ],
+            [
+              32.08149778395373,
+              40.408138697348214
+            ],
+            [
+              32.08149196948077,
+              40.408306421286895
+            ],
+            [
+              32.08116947391941,
+              40.408293412581415
+            ],
+            [
+              32.08062020386036,
+              40.40831480151494
+            ],
+            [
+              32.08046330444213,
+              40.408140290358354
+            ],
+            [
+              32.08040769462963,
+              40.40788967876028
+            ],
+            [
+              32.07901126859378,
+              40.407722140188426
+            ],
+            [
+              32.07880296180009,
+              40.407715437661786
+            ],
+            [
+              32.07862075716821,
+              40.40771245487147
+            ],
+            [
+              32.07862666164696,
+              40.40803966716484
+            ],
+            [
+              32.07813699024247,
+              40.4080706146653
+            ],
+            [
+              32.07768227127861,
+              40.40814731605672
+            ],
+            [
+              32.077574445612875,
+              40.40811520720243
+            ],
+            [
+              32.07740795892339,
+              40.408082630166305
+            ],
+            [
+              32.07701404758872,
+              40.40808885179638
+            ],
+            [
+              32.07692726304957,
+              40.4080946428237
+            ],
+            [
+              32.076941267778565,
+              40.4083112437983
+            ],
+            [
+              32.077342322275285,
+              40.40832552162141
+            ],
+            [
+              32.077256765464256,
+              40.40853466400716
+            ],
+            [
+              32.07706027527251,
+              40.408594152074905
+            ],
+            [
+              32.077036488389965,
+              40.408800365318605
+            ],
+            [
+              32.076734508751166,
+              40.40878597709839
+            ],
+            [
+              32.076716359982996,
+              40.408967470517666
+            ],
+            [
+              32.0767445057836,
+              40.409088907579154
+            ],
+            [
+              32.076588093149624,
+              40.40909486274286
+            ],
+            [
+              32.07637250317679,
+              40.40860378876789
+            ],
+            [
+              32.0765174138541,
+              40.408422227316876
+            ],
+            [
+              32.07647916959491,
+              40.40828981302447
+            ],
+            [
+              32.07623144652027,
+              40.40834835011786
+            ],
+            [
+              32.07596336686702,
+              40.408258675666346
+            ],
+            [
+              32.0753285082578,
+              40.40771633948915
+            ],
+            [
+              32.075218210813034,
+              40.40756371678029
+            ],
+            [
+              32.07495905137954,
+              40.40765746074524
+            ],
+            [
+              32.075079864957694,
+              40.40785078205598
+            ],
+            [
+              32.07504086269036,
+              40.4079546621991
+            ],
+            [
+              32.0746933964987,
+              40.4079845713959
+            ],
+            [
+              32.07463658721581,
+              40.407771499885214
+            ],
+            [
+              32.07482364044211,
+              40.407652685060874
+            ],
+            [
+              32.07503798084619,
+              40.40754561511199
+            ],
+            [
+              32.074501335919926,
+              40.407574460393626
+            ],
+            [
+              32.07447275540174,
+              40.40826764527521
+            ],
+            [
+              32.07476240207009,
+              40.40849419731291
+            ],
+            [
+              32.07471257361384,
+              40.40888958461076
+            ],
+            [
+              32.07452923997851,
+              40.40888280407132
+            ],
+            [
+              32.074515145216935,
+              40.40901732153988
+            ],
+            [
+              32.07476139283378,
+              40.409023795112915
+            ],
+            [
+              32.07475449087478,
+              40.40941592376127
+            ],
+            [
+              32.074428264496596,
+              40.409528761453295
+            ],
+            [
+              32.07445681728599,
+              40.40990397361794
+            ],
+            [
+              32.074876829497924,
+              40.410289523041456
+            ],
+            [
+              32.075050088845344,
+              40.41056773431078
+            ],
+            [
+              32.07538763188528,
+              40.41069569890221
+            ],
+            [
+              32.07617277572407,
+              40.41055401703562
+            ],
+            [
+              32.076665508590054,
+              40.410472852416
+            ],
+            [
+              32.07722685835503,
+              40.410284349037546
+            ],
+            [
+              32.07788974451387,
+              40.410217594898825
+            ],
+            [
+              32.07889220002514,
+              40.41019956022281
+            ],
+            [
+              32.07906213715391,
+              40.41020415590934
+            ],
+            [
+              32.07920859835467,
+              40.4101937955735
+            ],
+            [
+              32.079809294526775,
+              40.41007394373946
+            ],
+            [
+              32.08067433826324,
+              40.4100937030633
+            ],
+            [
+              32.08111017409387,
+              40.410125858910135
+            ],
+            [
+              32.08145957749688,
+              40.410151635070434
+            ],
+            [
+              32.08206770127625,
+              40.410143767271094
+            ],
+            [
+              32.08233353122376,
+              40.410140024020194
+            ],
+            [
+              32.082465175863426,
+              40.410090296541455
+            ],
+            [
+              32.08258065652243,
+              40.41004666336372
+            ],
+            [
+              32.08325742343513,
+              40.40890176617718
+            ],
+            [
+              32.083398436483364,
+              40.40866318814338
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "BEYPAZARI",
+        "neighborhood_village": "SARAY",
+        "block": "EK-16/2",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.082465175863426,
+              40.410090296541455
+            ],
+            [
+              32.08111017409387,
+              40.410125858910135
+            ],
+            [
+              32.08145957749688,
+              40.410151635070434
+            ],
+            [
+              32.08206770127625,
+              40.410143767271094
+            ],
+            [
+              32.08233353122376,
+              40.410140024020194
+            ],
+            [
+              32.082465175863426,
+              40.410090296541455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İZMİR",
+        "district": "ALİAĞA",
+        "neighborhood_village": "KÜLTÜR",
+        "block": "A1",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7931",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.98401438210305,
+              38.79776220510103
+            ],
+            [
+              26.98412220092935,
+              38.79794445296368
+            ],
+            [
+              26.984309202902743,
+              38.79819220001251
+            ],
+            [
+              26.984424974656992,
+              38.79833409252064
+            ],
+            [
+              26.98453349671544,
+              38.798467065967536
+            ],
+            [
+              26.98456836571139,
+              38.79851373235117
+            ],
+            [
+              26.98471024796959,
+              38.798754446477
+            ],
+            [
+              26.984789423353117,
+              38.798859220593364
+            ],
+            [
+              26.984820380581063,
+              38.79889777913202
+            ],
+            [
+              26.984358131511833,
+              38.7976380303962
+            ],
+            [
+              26.98401438210305,
+              38.79776220510103
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "ÇAYCUMA",
+        "neighborhood_village": "ŞEYHOĞLU",
+        "block": null,
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84.",
+        "transformed": true,
+        "original_epsg": "7933",
+        "target_epsg": "4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.08196805408812,
+              41.370182204614984
+            ],
+            [
+              32.083387073366005,
+              41.37005368607759
+            ],
+            [
+              32.08437671826918,
+              41.369731571742754
+            ],
+            [
+              32.085249033547164,
+              41.36924356459694
+            ],
+            [
+              32.08603768328528,
+              41.368566704552734
+            ],
+            [
+              32.086514258684694,
+              41.36810255553133
+            ],
+            [
+              32.08675302840746,
+              41.36784864960001
+            ],
+            [
+              32.087259588037384,
+              41.367162518800455
+            ],
+            [
+              32.08345886008207,
+              41.36572247644562
+            ],
+            [
+              32.08308505602561,
+              41.3659490083028
+            ],
+            [
+              32.08196805408812,
+              41.370182204614984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 0,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "ANKARA",
+        "district": "NALLIHAN",
+        "neighborhood_village": "ATATÜRK",
+        "block": null,
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.36844422097231,
+          40.184737193792884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 1,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "ANKARA",
+        "district": "BEYPAZARI",
+        "neighborhood_village": "SARAY",
+        "block": "EK16-1",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.083398436483364,
+          40.40866318814338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 2,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "ANKARA",
+        "district": "BEYPAZARI",
+        "neighborhood_village": "SARAY",
+        "block": "EK-16/2",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.082465175863426,
+          40.410090296541455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 3,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "İZMİR",
+        "district": "ALİAĞA",
+        "neighborhood_village": "KÜLTÜR",
+        "block": "A1",
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.98401438210305,
+          38.79776220510103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "polygonIndex": 4,
+        "ringIndex": 0,
+        "isStartPoint": true,
+        "province": "ZONGULDAK",
+        "district": "ÇAYCUMA",
+        "neighborhood_village": "ŞEYHOĞLU",
+        "block": null,
+        "parcel": null,
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.08196805408812,
+          41.370182204614984
+        ]
+      }
+    }
+  ]
+}

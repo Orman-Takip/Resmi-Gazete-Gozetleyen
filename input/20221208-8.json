@@ -1,0 +1,1099 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAKARYA",
+        "district": "HENDEK",
+        "neighborhood_village": "AKOVA",
+        "block": "1984",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [557485.572, 4516552.773],
+            [557502.234, 4516549.089],
+            [557522.339, 4516540.344],
+            [557528.707, 4516537.883],
+            [557529.337, 4516517.245],
+            [557533.413, 4516504.915],
+            [557535.304, 4516500.254],
+            [557548.116, 4516485.181],
+            [557545.604, 4516483.046],
+            [557516.12, 4516467.217],
+            [557512.8, 4516478.941],
+            [557517.026, 4516495.776],
+            [557521.064, 4516511.672],
+            [557487.707, 4516521.747],
+            [557482.143, 4516525.67],
+            [557485.572, 4516552.773]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "7",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481183.426, 4515949.419],
+            [481180.767, 4515975.198],
+            [481191.732, 4515976.173],
+            [481194.381, 4515950.464],
+            [481183.426, 4515949.419]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "1017",
+        "parcel": "25",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480858.136, 4515908.829],
+            [480848.894, 4515905.349],
+            [480847.829, 4515908.193],
+            [480843.711, 4515919.18],
+            [480853.33, 4515922.785],
+            [480858.136, 4515908.829]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "997",
+        "parcel": "5",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480996.481, 4515937.544],
+            [480997.803, 4515918.866],
+            [480988.863, 4515918.232],
+            [480987.596, 4515938.027],
+            [480996.481, 4515937.544]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "1017",
+        "parcel": "20",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480916.618, 4515931.24],
+            [480916.51, 4515934.224],
+            [480920.065, 4515934.419],
+            [480919.196, 4515931.859],
+            [480916.618, 4515931.24]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "2-3-4-5-32",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481159.536, 4515947.166],
+            [481148.581, 4515946.121],
+            [481148.135, 4515950.482],
+            [481128.839, 4515949.384],
+            [481129.217, 4515956.481],
+            [481147.252, 4515959.045],
+            [481146.067, 4515970.511],
+            [481147.671, 4515972.257],
+            [481156.858, 4515973.074],
+            [481163.83, 4515973.692],
+            [481172.804, 4515974.483],
+            [481175.463, 4515948.665],
+            [481167.499, 4515947.92],
+            [481159.536, 4515947.166]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "10",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481218.623, 4515978.557],
+            [481221.252, 4515952.999],
+            [481213.289, 4515952.244],
+            [481210.66, 4515977.852],
+            [481218.623, 4515978.557]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "19-20",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481231.633, 4515929.65],
+            [481229.216, 4515953.753],
+            [481240.17, 4515954.788],
+            [481245.143, 4515955.262],
+            [481247.536, 4515929.989],
+            [481240.291, 4515929.952],
+            [481231.633, 4515929.65]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "116",
+        "parcel": "5",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480632.458, 4515735.032],
+            [480626.226, 4515734.652],
+            [480621.485, 4515734.357],
+            [480619.442, 4515765.043],
+            [480630.435, 4515765.678],
+            [480632.458, 4515735.032]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "116",
+        "parcel": "1-2-3",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480610.251, 4515733.673],
+            [480602.269, 4515733.179],
+            [480601.566, 4515745.061],
+            [480593.573, 4515744.516],
+            [480578.788, 4515743.514],
+            [480579.051, 4515753.923],
+            [480581.017, 4515758.696],
+            [480584.991, 4515763.034],
+            [480592.473, 4515763.47],
+            [480600.466, 4515763.934],
+            [480608.458, 4515764.399],
+            [480610.251, 4515733.673]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "107",
+        "parcel": "1-2-3-4",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480203.718, 4515679.573],
+            [480204.941, 4515659.991],
+            [480193.567, 4515665.575],
+            [480185.275, 4515670.08],
+            [480179.912, 4515672.58],
+            [480172.895, 4515667.151],
+            [480151.424, 4515674.03],
+            [480155.384, 4515686.407],
+            [480164.16, 4515683.315],
+            [480173.455, 4515682.87],
+            [480180.371, 4515681.277],
+            [480184.61, 4515680.764],
+            [480192.678, 4515679.818],
+            [480203.718, 4515679.573]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "107",
+        "parcel": "7-8",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480246.527, 4515652.036],
+            [480235.543, 4515651.361],
+            [480224.56, 4515650.686],
+            [480222.859, 4515678.057],
+            [480233.842, 4515678.819],
+            [480244.81, 4515679.616],
+            [480246.527, 4515652.036]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "997",
+        "parcel": "4",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Ada/Parsel was listed as 1/997_4, interpreted as Block 997, Parcel 4."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481120.69, 4515927.75],
+            [481100.792, 4515926.274],
+            [481099.691, 4515938.567],
+            [481119.589, 4515940.324],
+            [481120.69, 4515927.75]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "26",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481183.426, 4515949.419],
+            [481185.832, 4515924.672],
+            [481177.887, 4515923.884],
+            [481175.463, 4515948.665],
+            [481183.426, 4515949.419]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "110",
+        "parcel": "19-20",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Ada/Parsel was listed as 11019_20, interpreted as Block 110, Parcel 19-20."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481304.976, 4515985.591],
+            [481279.963, 4515963.431],
+            [481274.751, 4515969.507],
+            [481272.955, 4515971.6],
+            [481261.658, 4515984.759],
+            [481277.72, 4515991.258],
+            [481290.16, 4515999.041],
+            [481292.191, 4516000.311],
+            [481304.976, 4515985.591]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "107",
+        "parcel": "11-12-13",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [480265.646, 4515650.875],
+            [480263.646, 4515680.609],
+            [480284.787, 4515681.118],
+            [480285.402, 4515671.132],
+            [480285.897, 4515663.14],
+            [480286.582, 4515652.168],
+            [480273.618, 4515651.37],
+            [480265.646, 4515650.875]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "KÖRFEZ",
+        "neighborhood_village": "ÇAMLITEPE",
+        "block": "114",
+        "parcel": "23-24",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481213.289, 4515952.244],
+            [481215.749, 4515927.518],
+            [481207.958, 4515926.781],
+            [481196.813, 4515925.712],
+            [481194.381, 4515950.464],
+            [481205.326, 4515951.499],
+            [481213.289, 4515952.244]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "İZMİT",
+        "neighborhood_village": "YENİMAHALLE (ARIZLI)",
+        "block": "6099",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [490348.312, 4515664.929],
+            [490346.809, 4515641.817],
+            [490332.694, 4515637.836],
+            [490331.65, 4515644.152],
+            [490326.124, 4515669.667],
+            [490341.733, 4515671.508],
+            [490348.312, 4515664.929]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "İZMİT",
+        "neighborhood_village": "YENİMAHALLE (ARIZLI)",
+        "block": "6099",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [490375.584, 4515600.319],
+            [490380.396, 4515568.947],
+            [490425.854, 4515547.049],
+            [490456.058, 4515550.522],
+            [490460.891, 4515523.489],
+            [490457.871, 4515508.991],
+            [490470.104, 4515501.44],
+            [490469.348, 4515495.097],
+            [490445.487, 4515490.566],
+            [490446.091, 4515463.231],
+            [490453.793, 4515451.603],
+            [490449.867, 4515424.57],
+            [490473.275, 4515397.537],
+            [490479.902, 4515406.695],
+            [490493.005, 4515428.52],
+            [490497.137, 4515433.522],
+            [490508.445, 4515431.565],
+            [490528.888, 4515422.213],
+            [490518.057, 4515408.488],
+            [490500.834, 4515402.641],
+            [490493.222, 4515385.678],
+            [490540.631, 4515386.983],
+            [490530.059, 4515329.275],
+            [490496.136, 4515328.747],
+            [490492.663, 4515299.751],
+            [490493.116, 4515267.432],
+            [490543.557, 4515278.155],
+            [490574.366, 4515249.913],
+            [490580.379, 4515247.328],
+            [490605.171, 4515268.205],
+            [490608.042, 4515274.729],
+            [490621.612, 4515285.69],
+            [490619.002, 4515314.396],
+            [490575.16, 4515299.26],
+            [490555.065, 4515286.733],
+            [490538.364, 4515301.609],
+            [490536.537, 4515314.135],
+            [490537.059, 4515324.313],
+            [490544.105, 4515336.317],
+            [490550.107, 4515346.495],
+            [490555.326, 4515355.629],
+            [490558.197, 4515361.109],
+            [490580.901, 4515371.547],
+            [490603.083, 4515364.24],
+            [490615.037, 4515356.978],
+            [490626.309, 4515359.021],
+            [490631.19, 4515344.156],
+            [490614.448, 4515338.659],
+            [490610.133, 4515355.946],
+            [490594.02, 4515352.554],
+            [490571.755, 4515346.162],
+            [490561.376, 4515339.723],
+            [490542.02, 4515320.302],
+            [490553.05, 4515289.07],
+            [490582.349, 4515308.206],
+            [490590.278, 4515314.471],
+            [490621.713, 4515322.33],
+            [490624.939, 4515280.014],
+            [490454.426, 4515137.478],
+            [490442.64, 4515146.584],
+            [490429.954, 4515153.471],
+            [490425.967, 4515143.141],
+            [490379.667, 4515108.91],
+            [490321.48, 4515129.829],
+            [490296.957, 4515447.685],
+            [490324.839, 4515460.692],
+            [490317.917, 4515493.382],
+            [490339.019, 4515498.759],
+            [490331.187, 4515533.444],
+            [490331.247, 4515545.93],
+            [490350.397, 4515586.641],
+            [490356.839, 4515598.356],
+            [490368.772, 4515605.281],
+            [490375.584, 4515600.319]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "İZMİT",
+        "neighborhood_village": "YENİMAHALLE (ARIZLI)",
+        "block": "6099",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [490740.329, 4515347.329],
+            [490700.988, 4515341.951],
+            [490696.761, 4515353.124],
+            [490721.715, 4515361.042],
+            [490740.329, 4515347.329]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "İZMİT",
+        "neighborhood_village": "YENİMAHALLE (ARIZLI)",
+        "block": "6099",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [490335.267, 4515584.556],
+            [490332.086, 4515567.619],
+            [490332.4, 4515556.518],
+            [490322.347, 4515534.632],
+            [490309.766, 4515538.849],
+            [490320.774, 4515592.534],
+            [490335.267, 4515584.556]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KOCAELİ",
+        "district": "İZMİT",
+        "neighborhood_village": "YENİMAHALLE (ARIZLI)",
+        "block": "6099",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 30",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [490483.998, 4515681.005],
+            [490490.491, 4515659.862],
+            [490489.736, 4515653.217],
+            [490482.638, 4515635.548],
+            [490464.818, 4515620.747],
+            [490452.585, 4515602.625],
+            [490437.515, 4515607.45],
+            [490426.079, 4515588.851],
+            [490408.184, 4515594.47],
+            [490423.136, 4515615.915],
+            [490455.907, 4515612.743],
+            [490452.434, 4515618.482],
+            [490463.459, 4515635.094],
+            [490474.936, 4515646.572],
+            [490473.577, 4515661.07],
+            [490468.442, 4515667.866],
+            [490473.426, 4515683.422],
+            [490483.998, 4515681.005]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [621727.46, 4564232.9],
+            [621616.23, 4564264.84],
+            [621611.16, 4564330.06],
+            [621673.51, 4564359.98],
+            [621689.28, 4564397.6],
+            [621734.6, 4564423.46],
+            [621827.55, 4564315.06],
+            [621833.81, 4564307.75],
+            [621896.74, 4564234.36],
+            [621905.7, 4564223.93],
+            [621966.12, 4564153.46],
+            [621974.96, 4564143.14],
+            [622007.61, 4564105.07],
+            [622011.49, 4564097.87],
+            [621969.1, 4564071.28],
+            [621956.72, 4564129.8],
+            [621953.66, 4564144.33],
+            [621896.95, 4564218.91],
+            [621888.7, 4564229.75],
+            [621884.11, 4564235.77],
+            [621779.61, 4564312.41],
+            [621725.31, 4564274.3],
+            [621727.46, 4564232.9]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [621519.287, 4564640.783],
+            [621541.555, 4564631.431],
+            [621548.727, 4564611.526],
+            [621572.992, 4564612.892],
+            [621578.148, 4564640.757],
+            [621587.211, 4564630.165],
+            [621608.656, 4564610.852],
+            [621589.62, 4564601.45],
+            [621570.22, 4564587.53],
+            [621534.06, 4564568.34],
+            [621501.77, 4564591.2],
+            [621469.11, 4564614.31],
+            [621501.0, 4564622.32],
+            [621497.498, 4564640.079],
+            [621519.287, 4564640.783]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [622668.4, 4564683.54],
+            [622765.441, 4564713.866],
+            [622723.707, 4564652.947],
+            [622711.715, 4564622.943],
+            [622696.75, 4564622.54],
+            [622665.8, 4564629.25],
+            [622590.56, 4564645.54],
+            [622554.96, 4564653.24],
+            [622575.49, 4564675.26],
+            [622589.49, 4564691.79],
+            [622592.28, 4564690.02],
+            [622618.35, 4564673.48],
+            [622668.4, 4564683.54]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Point order assumed from coordinate list as no Area Summary Table was present for this specific geometry."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [622150.34, 4563772.27],
+            [622210.48, 4563675.2],
+            [622240.95, 4563640.8],
+            [622168.544, 4563591.961],
+            [622157.61, 4563619.2],
+            [622149.41, 4563639.67],
+            [622155.17, 4563690.98],
+            [622154.5, 4563731.44],
+            [622154.97, 4563751.15],
+            [622150.34, 4563772.27]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-79-88.pdf, pages 1-3."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [622893.1, 4564969.3],
+            [622932.852, 4564964.166],
+            [622921.044, 4564958.944],
+            [622907.774, 4564948.468],
+            [622895.259, 4564930.891],
+            [622895.931, 4564916.295],
+            [622875.65, 4564943.29],
+            [622939.33, 4564980.25],
+            [622989.39, 4564990.27],
+            [622893.1, 4564969.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-79-88.pdf, pages 2-4."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [622832.33, 4564815.86],
+            [622843.12, 4564823.394],
+            [622834.123, 4564808.829],
+            [622832.33, 4564815.86]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-79-88.pdf, pages 5-7."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [621441.295, 4563488.438],
+            [621421.831, 4563486.236],
+            [621407.969, 4563485.429],
+            [621378.94, 4563477.93],
+            [621238.13, 4563440.85],
+            [621217.24, 4563456.31],
+            [621242.77, 4563460.2],
+            [621277.44, 4563473.94],
+            [621315.48, 4563489.56],
+            [621366.6, 4563502.89],
+            [621373.81, 4563505.85],
+            [621388.9, 4563512.04],
+            [621422.42, 4563525.81],
+            [621467.18, 4563527.44],
+            [621479.2, 4563514.75],
+            [621481.42, 4563512.4],
+            [621483.39, 4563501.9],
+            [621484.209, 4563497.542],
+            [621441.295, 4563488.438]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-79-88.pdf, pages 8-10."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [622875.65, 4564943.29],
+            [622893.1, 4564969.3],
+            [622939.33, 4564980.25],
+            [622989.39, 4564990.27],
+            [623000.43, 4564966.25],
+            [622932.852, 4564964.166],
+            [622921.044, 4564958.944],
+            [622907.774, 4564948.468],
+            [622895.259, 4564930.891],
+            [622895.931, 4564916.295],
+            [622875.65, 4564943.29]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ZONGULDAK",
+        "district": "EREĞLİ",
+        "neighborhood_village": "HAMZAFAKIHLI",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 33",
+        "final_projection": 30,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-89-97.pdf, pages 1-3."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [621586.72, 4563476.33],
+            [621581.06, 4563519.23],
+            [621605.13, 4563504.69],
+            [621640.36, 4563477.19],
+            [621609.72, 4563481.12],
+            [621586.72, 4563476.33]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "RİZE",
+        "district": "İKİZDERE",
+        "neighborhood_village": "DİKTAŞ",
+        "block": "114",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 42",
+        "final_projection": 42,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-89-97.pdf, pages 4-6."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [374244.103, 4501540.314],
+            [374224.19, 4501557.287],
+            [374220.524, 4501581.139],
+            [374231.106, 4501581.765],
+            [374225.85, 4501612.737],
+            [374216.159, 4501611.014],
+            [374215.768, 4501616.783],
+            [374224.449, 4501618.761],
+            [374222.125, 4501626.068],
+            [374213.891, 4501624.236],
+            [374212.16, 4501634.075],
+            [374220.7, 4501635.708],
+            [374220.534, 4501644.37],
+            [374223.985, 4501644.041],
+            [374232.401, 4501643.238],
+            [374232.132, 4501634.45],
+            [374224.256, 4501633.217],
+            [374229.157, 4501614.711],
+            [374238.062, 4501618.498],
+            [374244.523, 4501599.03],
+            [374234.859, 4501597.813],
+            [374235.827, 4501582.358],
+            [374254.844, 4501574.481],
+            [374258.207, 4501544.211],
+            [374244.103, 4501540.314]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "KARESİ",
+        "neighborhood_village": "KABAKDERE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Area details from PDF 20221208-8-89-97.pdf, pages 7-9."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [572042.89, 4394856.18],
+            [572053.68, 4394848.95],
+            [572062.61, 4394855.45],
+            [572080.6, 4394838.64],
+            [572074.82, 4394799.37],
+            [572048.07, 4394769.55],
+            [572040.54, 4394776.42],
+            [572054.89, 4394791.52],
+            [572018.25, 4394832.15],
+            [572042.89, 4394856.18]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MUĞLA",
+        "district": "BODRUM",
+        "neighborhood_village": "GÖLTÜRKBÜKÜ",
+        "block": "104",
+        "parcel": "2-A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Degree, DOM: 27",
+        "final_projection": 27,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [536317.0341, 4110455.1261],
+            [536315.9347, 4110431.7446],
+            [536315.3664, 4110430.8643],
+            [536310.49, 4110433.067],
+            [536308.228, 4110434.674],
+            [536310.818, 4110443.049],
+            [536313.268, 4110451.095],
+            [536317.0341, 4110455.1261]
+          ]
+        ]
+      }
+    }
+  ]
+}

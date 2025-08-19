@@ -1,0 +1,637 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "YENİŞEHİR",
+        "neighborhood_village": "ÇAVAK",
+        "block": "N/A",
+        "parcel": "N/A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [636564.436, 4081280.594],
+            [636557.129, 4081214.056],
+            [636545.645, 4081141.945],
+            [636550.473, 4081086.595],
+            [636574.073, 4081044.825],
+            [636609.692, 4080991.917],
+            [636600.637, 4080912.754],
+            [636595.746, 4080850.012],
+            [636554.888, 4080757.369],
+            [636516.073, 4080748.695],
+            [636442.869, 4080736.3],
+            [636383.008, 4080728.135],
+            [636341.285, 4080775.159],
+            [636314.54, 4080881.6],
+            [636302.325, 4080931.991],
+            [636262.943, 4080988.44],
+            [636257.658, 4081035.822],
+            [636285.47, 4081113.474],
+            [636258.341, 4081228.685],
+            [636332.651, 4081259.55],
+            [636356.118, 4081250.78],
+            [636408.53, 4081285.022],
+            [636408.919, 4081307.804],
+            [636377.658, 4081333.424],
+            [636370.204, 4081405.579],
+            [636410.203, 4081459.663],
+            [636423.794, 4081479.46],
+            [636423.111, 4081510.744],
+            [636417.847, 4081602.623],
+            [636497.898, 4081651.0],
+            [636532.391, 4081664.94],
+            [636557.569, 4081594.794],
+            [636573.681, 4081569.096],
+            [636576.889, 4081540.431],
+            [636590.351, 4081489.608],
+            [636629.698, 4081473.918],
+            [636618.873, 4081420.883],
+            [636575.864, 4081353.862],
+            [636586.03, 4081330.735],
+            [636564.436, 4081280.594]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "MEZİTLİ",
+        "neighborhood_village": "BOZÖN",
+        "block": "N/A",
+        "parcel": "N/A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [633131.841, 4076472.849],
+            [633161.081, 4076572.646],
+            [633148.062, 4076630.61],
+            [633193.19, 4076601.647],
+            [633227.545, 4076671.03],
+            [633262.285, 4076686.591],
+            [633290.12, 4076677.307],
+            [633377.703, 4076595.772],
+            [633446.559, 4076631.1],
+            [633533.969, 4076652.854],
+            [633540.907, 4076645.821],
+            [633523.401, 4076605.338],
+            [633481.892, 4076561.74],
+            [633399.418, 4076538.527],
+            [633429.695, 4076476.822],
+            [633433.065, 4076470.125],
+            [633340.031, 4076436.845],
+            [633330.819, 4076434.855],
+            [633301.076, 4076428.419],
+            [633260.97, 4076439.156],
+            [633237.918, 4076452.594],
+            [633239.237, 4076456.678],
+            [633214.83, 4076547.936],
+            [633178.943, 4076545.53],
+            [633172.394, 4076484.671],
+            [633172.589, 4076481.248],
+            [633131.841, 4076472.849]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "BOZYAZI",
+        "neighborhood_village": "TEKMEN",
+        "block": "284",
+        "parcel": "1",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [508151.009, 3997737.373],
+            [508128.935, 3997805.791],
+            [508189.632, 3997807.023],
+            [508186.46, 3997845.614],
+            [508250.046, 3997877.494],
+            [508267.937, 3997887.413],
+            [508265.789, 3997894.296],
+            [508247.611, 3997914.697],
+            [508233.281, 3997930.905],
+            [508238.325, 3997936.251],
+            [508246.003, 3997944.387],
+            [508293.463, 3997895.891],
+            [508295.729, 3997894.248],
+            [508302.007, 3997891.547],
+            [508305.032, 3997889.896],
+            [508280.383, 3997881.284],
+            [508279.315, 3997880.767],
+            [508203.904, 3997844.213],
+            [508201.013, 3997836.163],
+            [508201.554, 3997832.859],
+            [508202.949, 3997824.332],
+            [508210.164, 3997802.035],
+            [508211.357, 3997798.347],
+            [508228.924, 3997798.395],
+            [508228.407, 3997790.377],
+            [508227.256, 3997782.626],
+            [508226.667, 3997778.657],
+            [508226.128, 3997771.099],
+            [508225.897, 3997767.867],
+            [508226.117, 3997760.567],
+            [508226.357, 3997754.847],
+            [508224.027, 3997746.307],
+            [508186.821, 3997719.244],
+            [508193.984, 3997713.444],
+            [508193.802, 3997711.438],
+            [508174.789, 3997722.812],
+            [508161.876, 3997731.158],
+            [508151.009, 3997737.373]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "ÇAMLIYAYLA",
+        "neighborhood_village": "ÇAYIREKİNLİĞİ",
+        "block": "N/A",
+        "parcel": "N/A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece, D.O.M. 36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [377814.225, 4116868.625],
+            [377801.146, 4116881.958],
+            [377786.567, 4116892.733],
+            [377779.043, 4116901.66],
+            [377773.731, 4116898.268],
+            [377767.167, 4116903.353],
+            [377758.402, 4116907.505],
+            [377750.538, 4116901.365],
+            [377746.93, 4116890.154],
+            [377814.225, 4116868.625]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "MUT",
+        "neighborhood_village": "NARLI",
+        "block": "A",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [556537.509, 4059146.653],
+            [556585.24, 4059108.03],
+            [556578.149, 4059062.668],
+            [556509.646, 4059107.395],
+            [556461.596, 4059142.216],
+            [556404.343, 4059156.687],
+            [556450.367, 4059211.518],
+            [556482.686, 4059193.222],
+            [556512.398, 4059163.055],
+            [556537.509, 4059146.653]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "AKDENİZ",
+        "neighborhood_village": "EVCİ",
+        "block": "A",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Coordinate extraction for this feature was based on OCR data that was difficult to parse and may contain inaccuracies."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [391176.038, 4086324.352],
+            [391272.328, 4086255.708],
+            [391275.488, 4086185.166],
+            [391216.564, 4086147.46],
+            [391187.415, 4086111.77],
+            [391187.042, 4086118.3],
+            [391165.582, 4086120.251],
+            [391151.925, 4086113.986],
+            [391139.097, 4086102.261],
+            [391130.847, 4086089.08],
+            [391100.144, 4086056.281],
+            [391084.691, 4086052.424],
+            [391065.265, 4086053.305],
+            [391040.84, 4086057.236],
+            [391026.829, 4086070.251],
+            [391008.035, 4086074.112],
+            [391007.609, 4086076.391],
+            [391023.067, 4086093.821],
+            [391063.223, 4086114.492],
+            [391093.217, 4086133.646],
+            [391106.829, 4086165.973],
+            [391124.824, 4086207.635],
+            [391150.969, 4086246.53],
+            [391164.33, 4086261.88],
+            [391178.887, 4086275.28],
+            [391188.888, 4086280.018],
+            [391193.105, 4086279.462],
+            [391199.016, 4086287.939],
+            [391200.635, 4086294.378],
+            [391192.797, 4086304.502],
+            [391123.481, 4086345.218],
+            [391151.658, 4086389.387],
+            [391275.341, 4086388.323],
+            [391367.623, 4086327.315],
+            [391473.399, 4086336.907],
+            [391469.398, 4086308.479],
+            [391337.004, 4086304.282],
+            [391176.038, 4086324.352]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "AKDENİZ",
+        "neighborhood_village": "EVCİ",
+        "block": "B",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Coordinate extraction for this feature was based on OCR data that was difficult to parse and may contain inaccuracies."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [391386.437, 4085996.208],
+            [391189.147, 4085952.6],
+            [391186.376, 4085969.681],
+            [391190.644, 4085989.063],
+            [391190.787, 4086014.746],
+            [391187.611, 4086029.971],
+            [391185.019, 4086045.896],
+            [391195.516, 4086058.238],
+            [391218.653, 4086051.906],
+            [391247.434, 4086017.949],
+            [391326.906, 4086006.527],
+            [391386.437, 4085996.208]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "AKDENİZ",
+        "neighborhood_village": "EVCİ",
+        "block": "C",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:36",
+        "final_projection": 36,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Coordinate extraction for this feature was based on OCR data that was difficult to parse and may contain inaccuracies."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [391109.412, 4085633.793],
+            [391131.358, 4085608.936],
+            [391080.076, 4085579.377],
+            [391053.652, 4085554.072],
+            [391036.857, 4085543.099],
+            [391021.181, 4085546.234],
+            [391012.204, 4085540.804],
+            [391007.803, 4085546.601],
+            [391015.374, 4085553.124],
+            [391029.126, 4085602.913],
+            [391055.546, 4085667.513],
+            [391060.089, 4085762.342],
+            [391060.797, 4085776.158],
+            [391073.76, 4085793.028],
+            [391086.189, 4085801.924],
+            [391092.001, 4085810.447],
+            [391102.525, 4085816.671],
+            [391115.766, 4085816.085],
+            [391130.037, 4085813.554],
+            [391136.464, 4085804.396],
+            [391136.248, 4085787.67],
+            [391136.982, 4085776.329],
+            [391142.251, 4085776.814],
+            [391151.117, 4085779.967],
+            [391155.533, 4085785.612],
+            [391223.736, 4085699.047],
+            [391179.884, 4085672.887],
+            [391175.789, 4085654.474],
+            [391156.662, 4085647.677],
+            [391109.412, 4085633.793]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Coordinate extraction for this feature was based on OCR data that was difficult to parse and may contain inaccuracies."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [468722.44, 4481643.97],
+            [468713.1, 4481637.47],
+            [468703.76, 4481631.9],
+            [468692.73, 4481625.91],
+            [468689.54, 4481628.94],
+            [468683.55, 4481624.29],
+            [468681.85, 4481624.69],
+            [468680.38, 4481623.74],
+            [468680.7, 4481622.57],
+            [468679.34, 4481621.53],
+            [468678.77, 4481622.39],
+            [468673.29, 4481617.78],
+            [468659.49, 4481629.39],
+            [468662.88, 4481634.44],
+            [468666.27, 4481639.18],
+            [468669.28, 4481642.79],
+            [468673.19, 4481646.93],
+            [468676.73, 4481649.12],
+            [468678.54, 4481646.56],
+            [468681.85, 4481648.14],
+            [468682.97, 4481649.13],
+            [468686.25, 4481646.62],
+            [468705.89, 4481648.04],
+            [468730.44, 4481654.33],
+            [468730.65, 4481653.59],
+            [468725.31, 4481649.17],
+            [468722.44, 4481643.97]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [468681.81, 4481712.92],
+            [468657.63, 4481668.52],
+            [468650.11, 4481672.06],
+            [468655.18, 4481681.63],
+            [468660.64, 4481690.17],
+            [468663.49, 4481695.11],
+            [468667.97, 4481701.61],
+            [468670.49, 4481704.9],
+            [468675.86, 4481710.28],
+            [468679.39, 4481714.79],
+            [468681.81, 4481712.92]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [469468.23, 4481901.51],
+            [469435.86, 4481888.94],
+            [469435.58, 4481891.33],
+            [469435.43, 4481894.34],
+            [469435.55, 4481900.33],
+            [469437.04, 4481909.02],
+            [469466.57, 4481912.05],
+            [469468.23, 4481901.51]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [469755.97, 4482088.1],
+            [469769.46, 4482112.44],
+            [469773.28, 4482114.3],
+            [469785.92, 4482109.76],
+            [469789.85, 4482108.92],
+            [469797.46, 4482110.57],
+            [469802.79, 4482107.79],
+            [469803.1, 4482106.25],
+            [469755.97, 4482088.1]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [469855.64, 4482171.3],
+            [469830.19, 4482176.1],
+            [469823.3, 4482178.41],
+            [469821.2, 4482180.12],
+            [469817.91, 4482184.1],
+            [469815.74, 4482188.13],
+            [469814.57, 4482191.1],
+            [469812.66, 4482194.33],
+            [469807.94, 4482198.2],
+            [469801.68, 4482204.25],
+            [469798.28, 4482207.41],
+            [469792.04, 4482220.77],
+            [469787.2, 4482226.62],
+            [469805.18, 4482243.27],
+            [469810.69, 4482249.24],
+            [469829.42, 4482256.89],
+            [469839.22, 4482261.25],
+            [469809.33, 4482209.08],
+            [469875.96, 4482175.16],
+            [469878.26, 4482169.76],
+            [469855.64, 4482171.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [469853.09, 4482285.46],
+            [469840.87, 4482264.13],
+            [469838.02, 4482274.08],
+            [469838.38, 4482277.15],
+            [469853.09, 4482285.46]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Essential coordinate data for points 74, 75, 71, 72, 73 (as per Alan Çizelgesi) is missing from the provided PDF data. Geometry is incomplete. Datum and Projection assumed based on other sections in the same decree document series."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ANKARA",
+        "district": "KIZILCAHAMAM",
+        "neighborhood_village": "YENİCE, AKÇAY",
+        "block": "",
+        "parcel": "",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 Derece, DOM:33",
+        "final_projection": 33,
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84. Point order for polygon (76, 77, 78, 79, 80, 81, 82, 83, 84, OS.2018/1) derived from Kroki due to missing Alan Çizelgesi in provided PDF data. Point OS.2018/1 coordinates taken from table entry 'OS.20181/'."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [469914.14, 4482343.74],
+            [469913.37, 4482346.26],
+            [469912.22, 4482354.54],
+            [469912.52, 4482356.24],
+            [469913.91, 4482358.77],
+            [469916.57, 4482361.3],
+            [469922.54, 4482361.63],
+            [469925.6, 4482360.17],
+            [469928.54, 4482357.1],
+            [469922.64, 4482351.63],
+            [469914.14, 4482343.74]
+          ]
+        ]
+      }
+    }
+  ]
+}

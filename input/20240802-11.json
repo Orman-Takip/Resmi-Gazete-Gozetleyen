@@ -1,0 +1,1742 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "AMASYA",
+        "district": "MERKEZ",
+        "neighborhood_village": "Göllübağları Mah.",
+        "block": "2141",
+        "parcel": "1-A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece D.O.M. 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [485828.69, 4504834.39],
+            [485863.21, 4504890.39],
+            [485852.81, 4504904.64],
+            [485807.12, 4504929.79],
+            [485839.42, 4505105.04],
+            [485802.14, 4505121.57],
+            [485792.7, 4505110.25],
+            [485754.69, 4505064.66],
+            [485766.56, 4504978.09],
+            [485763.08, 4504970.88],
+            [485770.71, 4504960.61],
+            [485809.81, 4504828.57],
+            [485828.69, 4504834.39]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "AMASYA",
+        "district": "MERKEZ",
+        "neighborhood_village": "Ziyaret Beldesi",
+        "block": "300",
+        "parcel": "56-A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece D.O.M. 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [485863.21, 4504890.39],
+            [485852.81, 4504904.64],
+            [485807.12, 4504929.79],
+            [485839.42, 4505105.04],
+            [485962.01, 4505050.67],
+            [485863.21, 4504890.39]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BİNGÖL",
+        "district": "GENÇ",
+        "neighborhood_village": "ŞEHİTKÖY",
+        "block": "250",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 42",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [369657.64, 4283769.21],
+            [369485.18, 4283735.91],
+            [369456.58, 4283911.95],
+            [369686.81, 4283968.15],
+            [369734.84, 4283979.88],
+            [369761.02, 4283976.09],
+            [369657.64, 4283769.21]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "MERKEZ",
+        "neighborhood_village": "BALTACIKUYUCAĞI",
+        "block": "121",
+        "parcel": "1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [551032.84, 4590119.54],
+            [551035.97, 4590096.44],
+            [551025.8, 4590094.64],
+            [551010.93, 4590092.17],
+            [551009.21, 4590091.72],
+            [551008.46, 4590091.53],
+            [551003.02, 4590105.27],
+            [550997.21, 4590119.94],
+            [550991.66, 4590133.97],
+            [550996.34, 4590135.53],
+            [551000.81, 4590124.99],
+            [551001.95, 4590121.56],
+            [551006.07, 4590106.3],
+            [551011.33, 4590103.89],
+            [551018.55, 4590105.05],
+            [551022.75, 4590118.2],
+            [551032.84, 4590119.54]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "MERKEZ",
+        "neighborhood_village": "BALTACIKUYUCAĞI",
+        "block": "121",
+        "parcel": "B",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [551030.13, 4590081.89],
+            [551031.6, 4590053.37],
+            [551023.63, 4590052.71],
+            [551011.33, 4590050.96],
+            [551010.3, 4590050.88],
+            [551010.08, 4590059.06],
+            [551009.97, 4590063.28],
+            [551009.59, 4590077.69],
+            [551009.29, 4590088.73],
+            [551009.21, 4590091.72],
+            [551010.93, 4590092.17],
+            [551025.8, 4590094.64],
+            [551027.5, 4590092.5],
+            [551028.83, 4590087.15],
+            [551030.13, 4590081.89]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "TOSYA",
+        "neighborhood_village": "KARASAPACA",
+        "block": "EK16_2",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [593336.75, 4545001.55],
+            [593370.1, 4544980.0],
+            [593259.01, 4544877.46],
+            [593224.87, 4544881.98],
+            [593201.82, 4544850.91],
+            [593182.22, 4544850.83],
+            [593179.45, 4544725.4],
+            [593140.76, 4544731.79],
+            [593133.51, 4544666.59],
+            [593180.97, 4544637.31],
+            [593162.26, 4544631.01],
+            [593151.43, 4544632.31],
+            [593128.05, 4544633.49],
+            [593108.65, 4544635.78],
+            [593080.65, 4544660.83],
+            [593073.25, 4544685.55],
+            [593056.25, 4544727.43],
+            [593029.66, 4544768.4],
+            [593016.24, 4544756.44],
+            [593023.75, 4544721.87],
+            [593005.37, 4544713.85],
+            [592995.97, 4544705.28],
+            [592988.99, 4544726.89],
+            [592969.59, 4544731.1],
+            [592940.95, 4544728.32],
+            [592903.33, 4544728.02],
+            [592902.22, 4544728.48],
+            [592904.78, 4544738.47],
+            [592912.69, 4544761.32],
+            [592920.6, 4544781.54],
+            [592925.88, 4544799.12],
+            [592927.64, 4544821.97],
+            [592928.58, 4544839.01],
+            [592981.59, 4544822.66],
+            [593000.59, 4544813.6],
+            [593007.76, 4544800.68],
+            [593017.42, 4544789.38],
+            [593030.67, 4544783.03],
+            [593038.57, 4544772.88],
+            [593071.87, 4544728.01],
+            [593081.27, 4544726.37],
+            [593112.64, 4544741.81],
+            [593109.37, 4544786.98],
+            [593094.22, 4544792.07],
+            [593091.08, 4544796.15],
+            [593098.58, 4544806.52],
+            [593100.36, 4544813.42],
+            [593088.49, 4544830.11],
+            [593066.57, 4544835.88],
+            [593051.69, 4544840.85],
+            [593040.07, 4544856.16],
+            [593074.66, 4544990.06],
+            [593113.5, 4545055.27],
+            [593123.75, 4545087.58],
+            [593182.1, 4545137.05],
+            [593177.2, 4545100.44],
+            [593212.03, 4545111.16],
+            [593249.69, 4545104.93],
+            [593250.52, 4545088.24],
+            [593232.9, 4545062.04],
+            [593286.09, 4545064.83],
+            [593229.18, 4545047.6],
+            [593265.47, 4545041.89],
+            [593272.0, 4545013.26],
+            [593285.79, 4545020.83],
+            [593283.96, 4545045.99],
+            [593298.01, 4545031.93],
+            [593317.05, 4545014.98],
+            [593336.75, 4545001.55]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KÜTAHYA",
+        "district": "MERKEZ",
+        "neighborhood_village": "ALAYUNT",
+        "block": "A",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [511697.42, 4362477.95],
+            [511749.86, 4362470.58],
+            [511801.32, 4362468.45],
+            [511938.85, 4362488.76],
+            [511966.54, 4362439.89],
+            [511957.85, 4361924.74],
+            [511949.52, 4361926.55],
+            [511842.09, 4361804.88],
+            [511814.1, 4361821.38],
+            [511824.42, 4361856.37],
+            [511845.78, 4361874.1],
+            [511868.43, 4361893.38],
+            [511877.84, 4361921.36],
+            [511848.81, 4361943.49],
+            [511828.52, 4361916.96],
+            [511807.57, 4361903.94],
+            [511793.32, 4361885.87],
+            [511773.12, 4361872.85],
+            [511765.57, 4361863.09],
+            [511756.84, 4361852.09],
+            [511740.82, 4361845.64],
+            [511725.91, 4361844.02],
+            [511732.19, 4361814.46],
+            [511715.07, 4361809.89],
+            [511596.58, 4361814.64],
+            [511592.28, 4361862.54],
+            [511623.55, 4361869.03],
+            [511598.04, 4361947.25],
+            [511542.04, 4361928.79],
+            [511470.24, 4361933.55],
+            [511443.95, 4361978.17],
+            [511478.89, 4361993.57],
+            [511462.86, 4362052.97],
+            [511447.75, 4362084.95],
+            [511463.41, 4362088.15],
+            [511433.9, 4362172.77],
+            [511499.65, 4362203.52],
+            [511506.91, 4362188.63],
+            [511556.02, 4362205.63],
+            [511621.3, 4362224.04],
+            [511584.8, 4362409.48],
+            [511627.47, 4362407.73],
+            [511682.15, 4362421.35],
+            [511699.98, 4362441.98],
+            [511697.42, 4362477.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KÜTAHYA",
+        "district": "MERKEZ",
+        "neighborhood_village": "BÜYÜKSAKA",
+        "block": "118",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [511850.43, 4361150.65],
+            [511910.89, 4361177.96],
+            [511979.71, 4361210.42],
+            [511988.2, 4361112.11],
+            [511949.31, 4361110.25],
+            [511849.76, 4361104.5],
+            [511850.43, 4361150.65]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MANİSA",
+        "district": "GÖRDES",
+        "neighborhood_village": "KARAYAĞCI",
+        "block": "ALAN",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [606147.02, 4314097.05],
+            [606159.84, 4314099.46],
+            [606169.4, 4314106.59],
+            [606181.91, 4314116.15],
+            [606198.91, 4314118.55],
+            [606208.5, 4314118.13],
+            [606239.33, 4314132.9],
+            [606246.97, 4314136.6],
+            [606258.32, 4314146.24],
+            [606265.2, 4314157.76],
+            [606274.38, 4314168.05],
+            [606277.62, 4314161.02],
+            [606283.13, 4314154.46],
+            [606286.24, 4314151.23],
+            [606287.39, 4314144.61],
+            [606286.69, 4314140.02],
+            [606280.08, 4314133.05],
+            [606275.2, 4314127.43],
+            [606268.14, 4314119.94],
+            [606263.44, 4314115.89],
+            [606261.89, 4314114.17],
+            [606275.14, 4314103.72],
+            [606270.92, 4314097.71],
+            [606264.4, 4314091.12],
+            [606260.19, 4314090.72],
+            [606259.0, 4314089.76],
+            [606252.46, 4314086.06],
+            [606251.55, 4314085.72],
+            [606241.41, 4314053.69],
+            [606219.35, 4314035.32],
+            [606183.16, 4314030.11],
+            [606153.17, 4314037.13],
+            [606151.64, 4314062.08],
+            [606151.25, 4314068.57],
+            [606149.81, 4314092.03],
+            [606147.02, 4314097.05]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "Niğde",
+        "district": "Ulukışla",
+        "neighborhood_village": "Emirler",
+        "block": "A",
+        "parcel": "A",
+        "original_datum": "ITRF96",
+        "original_projection": "UTM 3 derece D.O.M. 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [367540.48, 4150673.38],
+            [367910.83, 4150605.57],
+            [368286.83, 4150617.54],
+            [368695.01, 4150645.34],
+            [368696.95, 4150633.82],
+            [368692.45, 4150627.07],
+            [368688.01, 4150626.01],
+            [368677.61, 4150619.17],
+            [368673.96, 4150621.25],
+            [368645.75, 4150632.84],
+            [368609.43, 4150610.82],
+            [368583.34, 4150589.97],
+            [368566.45, 4150575.55],
+            [368555.07, 4150565.45],
+            [368525.9, 4150547.27],
+            [368492.34, 4150551.76],
+            [368475.6, 4150532.13],
+            [368447.56, 4150531.38],
+            [368420.32, 4150522.75],
+            [368407.93, 4150515.94],
+            [368378.62, 4150500.57],
+            [368348.71, 4150462.31],
+            [368299.02, 4150448.44],
+            [368293.79, 4150453.36],
+            [368280.83, 4150458.82],
+            [368273.09, 4150461.49],
+            [368261.42, 4150463.23],
+            [368249.07, 4150465.36],
+            [368234.63, 4150468.06],
+            [368207.39, 4150462.27],
+            [368191.11, 4150461.29],
+            [368174.46, 4150454.0],
+            [368156.17, 4150441.1],
+            [368136.28, 4150427.39],
+            [368131.94, 4150428.15],
+            [368129.86, 4150483.9],
+            [368129.69, 4150488.53],
+            [368061.49, 4150486.06],
+            [367937.59, 4150470.65],
+            [367914.84, 4150351.3],
+            [367918.62, 4150351.02],
+            [367913.88, 4150334.37],
+            [367893.52, 4150341.69],
+            [367894.54, 4150345.55],
+            [367891.55, 4150348.24],
+            [367875.74, 4150362.45],
+            [367847.69, 4150381.5],
+            [367816.19, 4150354.55],
+            [367842.76, 4150338.21],
+            [367862.77, 4150322.71],
+            [367884.44, 4150309.97],
+            [367870.76, 4150288.26],
+            [367885.89, 4150282.81],
+            [367883.77, 4150271.96],
+            [367881.55, 4150263.74],
+            [367881.1, 4150260.08],
+            [367855.91, 4150292.87],
+            [367827.65, 4150301.88],
+            [367783.07, 4150275.17],
+            [367778.59, 4150285.86],
+            [367757.7, 4150274.14],
+            [367774.67, 4150260.55],
+            [367773.29, 4150261.02],
+            [367747.77, 4150279.19],
+            [367732.37, 4150329.43],
+            [367687.69, 4150375.36],
+            [367654.22, 4150345.0],
+            [367638.9, 4150353.16],
+            [367629.57, 4150363.65],
+            [367625.18, 4150372.14],
+            [367623.0, 4150379.31],
+            [367625.57, 4150392.01],
+            [367620.32, 4150407.47],
+            [367619.04, 4150423.34],
+            [367612.0, 4150433.25],
+            [367608.11, 4150438.96],
+            [367603.07, 4150446.34],
+            [367601.68, 4150453.68],
+            [367592.96, 4150477.28],
+            [367569.45, 4150468.36],
+            [367568.65, 4150471.5],
+            [367568.4, 4150479.21],
+            [367564.2, 4150496.59],
+            [367557.61, 4150518.68],
+            [367551.83, 4150528.66],
+            [367548.45, 4150534.5],
+            [367545.56, 4150543.66],
+            [367542.82, 4150559.18],
+            [367541.13, 4150557.93],
+            [367576.49, 4150585.61],
+            [367553.78, 4150623.29],
+            [367540.48, 4150673.38]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MERSİN",
+        "district": "YENİŞEHİR",
+        "neighborhood_village": "ÇAVAK",
+        "block": "113",
+        "parcel": "1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [369494.6, 4080060.37],
+            [369651.59, 4079994.28],
+            [369719.15, 4079976.31],
+            [369766.95, 4079935.99],
+            [369768.56, 4079914.11],
+            [369780.01, 4079810.55],
+            [369784.17, 4079789.39],
+            [369832.34, 4079767.06],
+            [369838.63, 4079745.35],
+            [369830.9, 4079741.71],
+            [369774.09, 4079749.65],
+            [369762.69, 4079757.55],
+            [369745.04, 4079766.71],
+            [369724.76, 4079768.47],
+            [369699.22, 4079774.22],
+            [369682.46, 4079777.73],
+            [369651.94, 4079784.55],
+            [369632.94, 4079787.97],
+            [369607.69, 4079791.77],
+            [369595.21, 4079790.99],
+            [369575.03, 4079787.48],
+            [369542.67, 4079789.53],
+            [369517.81, 4079797.45],
+            [369500.22, 4079799.68],
+            [369482.13, 4079799.96],
+            [369415.42, 4079807.05],
+            [369404.2, 4079802.2],
+            [369406.47, 4079841.66],
+            [369475.29, 4079894.11],
+            [369529.01, 4079907.86],
+            [369551.07, 4079913.51],
+            [369580.76, 4079886.1],
+            [369636.53, 4079910.36],
+            [369638.51, 4079942.99],
+            [369577.77, 4079962.19],
+            [369537.02, 4079975.08],
+            [369477.28, 4079993.96],
+            [369473.54, 4080005.18],
+            [369454.23, 4080055.57],
+            [369494.6, 4080060.37]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428438.81, 4554361.97],
+            [428448.81, 4554372.53],
+            [428459.74, 4554361.98],
+            [428450.33, 4554351.78],
+            [428438.81, 4554361.97]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A43",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428394.76, 4554422.3],
+            [428399.78, 4554432.1],
+            [428414.21, 4554428.52],
+            [428413.42, 4554419.31],
+            [428422.24, 4554417.15],
+            [428419.21, 4554400.88],
+            [428401.36, 4554404.89],
+            [428403.62, 4554419.89],
+            [428394.76, 4554422.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A2",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [429035.84, 4554224.44],
+            [429037.19, 4554202.24],
+            [429030.66, 4554203.3],
+            [429024.62, 4554220.72],
+            [429035.84, 4554224.44]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A3",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428626.45, 4554122.2],
+            [428626.26, 4554125.31],
+            [428646.64, 4554127.27],
+            [428647.21, 4554123.65],
+            [428626.45, 4554122.2]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A4",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428342.67, 4553895.19],
+            [428349.53, 4553894.19],
+            [428349.58, 4553895.54],
+            [428355.59, 4553894.64],
+            [428354.58, 4553887.68],
+            [428350.82, 4553888.29],
+            [428350.59, 4553886.06],
+            [428342.67, 4553895.19]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A5",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428358.27, 4553877.2],
+            [428359.86, 4553878.3],
+            [428362.49, 4553874.71],
+            [428364.52, 4553876.28],
+            [428369.46, 4553869.77],
+            [428366.86, 4553867.3],
+            [428358.27, 4553877.2]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A6",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [429259.62, 4553590.22],
+            [429266.81, 4553590.08],
+            [429266.81, 4553574.0],
+            [429261.29, 4553574.14],
+            [429261.39, 4553569.45],
+            [429265.08, 4553568.78],
+            [429263.02, 4553557.11],
+            [429261.67, 4553556.43],
+            [429259.62, 4553590.22]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "2125",
+        "parcel": "1-A7",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece D.O.M. 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [429266.43, 4553442.94],
+            [429269.19, 4553441.48],
+            [429263.66, 4553431.03],
+            [429266.43, 4553442.94]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A8",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [429117.76, 4553054.98],
+            [429108.84, 4553061.85],
+            [429127.98, 4553083.35],
+            [429139.27, 4553072.87],
+            [429117.76, 4553054.98]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A9",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428697.41, 4552949.83],
+            [428698.7, 4552950.14],
+            [428700.62, 4552941.23],
+            [428699.2, 4552940.64],
+            [428697.41, 4552949.83]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A10",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428124.53, 4553099.56],
+            [428123.68, 4553100.88],
+            [428127.45, 4553106.67],
+            [428131.05, 4553107.49],
+            [428124.53, 4553099.56]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A11",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427611.33, 4552840.38],
+            [427625.95, 4552839.68],
+            [427621.39, 4552831.05],
+            [427609.34, 4552837.52],
+            [427611.33, 4552840.38]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A37",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427557.13, 4552861.56],
+            [427569.72, 4552847.48],
+            [427562.88, 4552854.74],
+            [427556.21, 4552859.67],
+            [427557.13, 4552861.56]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A38",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427584.36, 4552836.3],
+            [427576.39, 4552842.06],
+            [427588.55, 4552841.48],
+            [427584.36, 4552836.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A12",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427492.83, 4552749.18],
+            [427486.17, 4552754.25],
+            [427493.49, 4552766.39],
+            [427506.27, 4552759.99],
+            [427528.74, 4552759.54],
+            [427530.2, 4552757.31],
+            [427492.83, 4552749.18]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A13",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427584.62, 4552783.22],
+            [427594.39, 4552781.29],
+            [427592.78, 4552775.52],
+            [427584.62, 4552783.22]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A14",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427611.95, 4552757.42],
+            [427613.91, 4552759.64],
+            [427630.25, 4552745.32],
+            [427628.05, 4552742.23],
+            [427611.95, 4552757.42]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A15",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427876.36, 4552763.78],
+            [427884.95, 4552764.68],
+            [427888.37, 4552762.03],
+            [427875.04, 4552760.63],
+            [427876.36, 4552763.78]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A16",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427911.65, 4552765.03],
+            [427915.73, 4552764.85],
+            [427918.65, 4552761.68],
+            [427922.99, 4552758.35],
+            [427921.48, 4552752.17],
+            [427911.65, 4552765.03]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A17",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427753.64, 4552706.17],
+            [427750.16, 4552712.18],
+            [427753.42, 4552722.49],
+            [427760.84, 4552727.02],
+            [427766.59, 4552725.38],
+            [427758.36, 4552717.74],
+            [427753.64, 4552706.17]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A18",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427755.0, 4552675.87],
+            [427747.15, 4552678.52],
+            [427741.09, 4552683.14],
+            [427742.54, 4552698.39],
+            [427751.54, 4552700.99],
+            [427749.34, 4552695.6],
+            [427755.0, 4552675.87]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A19",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427756.95, 4552669.07],
+            [427759.06, 4552661.72],
+            [427754.5, 4552667.7],
+            [427756.95, 4552669.07]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A20",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427870.89, 4552631.16],
+            [427859.27, 4552628.73],
+            [427855.72, 4552647.65],
+            [427867.89, 4552649.98],
+            [427877.47, 4552641.66],
+            [427863.76, 4552645.17],
+            [427870.89, 4552631.16]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A21",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427409.34, 4552657.3],
+            [427418.77, 4552647.98],
+            [427415.07, 4552642.94],
+            [427409.34, 4552657.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A22",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427459.04, 4552603.94],
+            [427454.68, 4552608.35],
+            [427459.38, 4552614.81],
+            [427459.04, 4552603.94]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A23",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428641.53, 4552628.5],
+            [428641.69, 4552665.53],
+            [428641.7, 4552668.16],
+            [428648.45, 4552666.8],
+            [428644.99, 4552643.59],
+            [428651.41, 4552642.0],
+            [428649.61, 4552633.04],
+            [428643.97, 4552633.97],
+            [428646.2, 4552610.26],
+            [428631.79, 4552608.42],
+            [428631.5, 4552611.11],
+            [428641.45, 4552610.79],
+            [428641.53, 4552628.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A24",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427284.7, 4552450.24],
+            [427284.36, 4552453.37],
+            [427298.55, 4552458.51],
+            [427299.68, 4552454.75],
+            [427284.7, 4552450.24]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A25",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427303.63, 4552455.95],
+            [427302.49, 4552459.04],
+            [427307.09, 4552462.03],
+            [427322.82, 4552467.96],
+            [427329.05, 4552467.59],
+            [427330.43, 4552464.03],
+            [427303.63, 4552455.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A40",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427362.0, 4552483.25],
+            [427361.21, 4552485.49],
+            [427371.74, 4552491.05],
+            [427362.0, 4552483.25]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A41",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427389.58, 4552473.97],
+            [427391.54, 4552465.41],
+            [427389.71, 4552464.91],
+            [427387.93, 4552473.63],
+            [427389.58, 4552473.97]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A26",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427440.13, 4552323.09],
+            [427456.14, 4552323.24],
+            [427456.08, 4552317.0],
+            [427440.45, 4552316.85],
+            [427440.13, 4552323.09]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A27",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427453.19, 4552215.39],
+            [427451.26, 4552224.59],
+            [427464.53, 4552223.56],
+            [427453.19, 4552215.39]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A28",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427036.7, 4552273.9],
+            [427026.27, 4552279.23],
+            [427025.92, 4552298.66],
+            [427039.23, 4552295.92],
+            [427038.21, 4552292.84],
+            [427070.66, 4552273.56],
+            [427069.0, 4552269.19],
+            [427044.32, 4552281.36],
+            [427036.7, 4552273.9]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A29",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427015.96, 4552253.6],
+            [427009.22, 4552255.34],
+            [427011.4, 4552272.78],
+            [427014.75, 4552272.44],
+            [427020.98, 4552268.85],
+            [427024.8, 4552267.94],
+            [427025.12, 4552262.58],
+            [427015.96, 4552253.6]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A30",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [426990.75, 4552222.59],
+            [426988.42, 4552219.66],
+            [426984.65, 4552222.82],
+            [426971.17, 4552219.66],
+            [426966.89, 4552235.1],
+            [426982.23, 4552238.82],
+            [426990.75, 4552222.59]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A31",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [426946.47, 4552125.85],
+            [426942.6, 4552128.02],
+            [426938.57, 4552146.05],
+            [426941.36, 4552147.57],
+            [426946.47, 4552125.85]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A32",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427188.39, 4552002.83],
+            [427203.53, 4551998.62],
+            [427195.93, 4551987.27],
+            [427183.77, 4551995.54],
+            [427188.39, 4552002.83]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A33",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427385.14, 4551948.48],
+            [427391.78, 4551957.63],
+            [427397.11, 4551954.91],
+            [427394.25, 4551950.2],
+            [427397.95, 4551948.23],
+            [427395.32, 4551943.43],
+            [427385.14, 4551948.48]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A34",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428589.6, 4552854.59],
+            [428593.9, 4552857.44],
+            [428597.21, 4552852.04],
+            [428594.11, 4552848.85],
+            [428594.99, 4552839.58],
+            [428579.64, 4552838.69],
+            [428579.81, 4552844.97],
+            [428582.26, 4552850.67],
+            [428583.44, 4552854.38],
+            [428589.6, 4552854.59]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A36",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428618.71, 4552817.2],
+            [428615.74, 4552825.39],
+            [428628.05, 4552826.79],
+            [428632.04, 4552821.16],
+            [428618.71, 4552817.2]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A35",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428304.61, 4552679.5],
+            [428303.7, 4552668.18],
+            [428302.91, 4552668.49],
+            [428303.92, 4552673.25],
+            [428302.91, 4552673.44],
+            [428303.95, 4552679.2],
+            [428304.61, 4552679.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "İSTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A39",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427741.45, 4553023.02],
+            [427746.69, 4553021.51],
+            [427738.48, 4553017.74],
+            [427741.45, 4553023.02]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "ISTANBUL",
+        "district": "BEYKOZ",
+        "neighborhood_village": "GÖRELE",
+        "block": "A42",
+        "parcel": "Part of 2125/1",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428322.72, 4553281.36],
+            [428338.53, 4553279.89],
+            [428336.02, 4553253.49],
+            [428315.28, 4553256.21],
+            [428318.6, 4553278.66],
+            [428322.33, 4553278.35],
+            [428322.72, 4553281.36]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "TEKKEKÖY",
+        "neighborhood_village": "TEKKEKÖY",
+        "block": "708",
+        "parcel": "19",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [540477.42, 4567889.8],
+            [540213.57, 4567813.13],
+            [540282.21, 4567629.87],
+            [540252.82, 4567673.28],
+            [540219.81, 4567715.5],
+            [540207.49, 4567730.9],
+            [540192.09, 4567750.7],
+            [540187.69, 4567758.62],
+            [540176.25, 4567773.58],
+            [540175.37, 4567775.56],
+            [540178.93, 4567779.55],
+            [540177.73, 4567787.39],
+            [540175.81, 4567789.86],
+            [540168.77, 4567799.1],
+            [540160.41, 4567809.66],
+            [540112.19, 4567868.43],
+            [540008.09, 4568020.02],
+            [539925.07, 4568033.43],
+            [540308.66, 4568142.03],
+            [540391.15, 4568142.59],
+            [540521.46, 4568218.14],
+            [540679.34, 4568225.88],
+            [540760.36, 4568274.62],
+            [540827.05, 4568340.67],
+            [541183.48, 4568413.75],
+            [541301.51, 4568267.57],
+            [541135.11, 4568168.7],
+            [540953.8, 4568109.31],
+            [540730.89, 4567993.89],
+            [540636.91, 4567956.6],
+            [540557.92, 4567921.13],
+            [540477.42, 4567889.8]
+          ]
+        ]
+      }
+    }
+  ]
+}

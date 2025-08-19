@@ -1,0 +1,1072 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "AMASYA",
+        "district": "MERKEZ",
+        "neighborhood_village": "KARAKÖPRÜ",
+        "block": "167",
+        "parcel": "75",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [481329.13, 4489808.5],
+            [481370.08, 4489795.55],
+            [481365.24, 4489737.29],
+            [481335.59, 4489736.77],
+            [481329.13, 4489808.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "BALYA",
+        "neighborhood_village": "GÖKTEPE",
+        "block": "101",
+        "parcel": "461-A",
+        "original_datum": "ED-50",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [545634.56, 4395771.55],
+            [545659.0, 4395764.9],
+            [545655.77, 4395756.5],
+            [545642.33, 4395755.63],
+            [545627.47, 4395745.86],
+            [545615.39, 4395737.68],
+            [545618.57, 4395726.82],
+            [545608.5, 4395720.28],
+            [545600.77, 4395733.63],
+            [545591.59, 4395750.07],
+            [545588.35, 4395756.47],
+            [545616.49, 4395758.63],
+            [545620.86, 4395761.91],
+            [545634.56, 4395771.55]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "BALYA",
+        "neighborhood_village": "GÖKTEPE",
+        "block": "101",
+        "parcel": "461-B",
+        "original_datum": "ED-50",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [545525.2, 4395667.47],
+            [545537.23, 4395676.71],
+            [545528.35, 4395691.85],
+            [545544.42, 4395700.67],
+            [545541.11, 4395724.41],
+            [545557.5, 4395729.83],
+            [545560.74, 4395721.76],
+            [545558.35, 4395714.99],
+            [545548.13, 4395712.77],
+            [545550.54, 4395686.01],
+            [545566.61, 4395686.58],
+            [545582.68, 4395650.5],
+            [545570.71, 4395651.4],
+            [545538.68, 4395653.82],
+            [545529.28, 4395654.54],
+            [545461.93, 4395659.63],
+            [545459.37, 4395671.23],
+            [545475.15, 4395677.73],
+            [545491.25, 4395685.53],
+            [545498.71, 4395673.52],
+            [545517.31, 4395683.06],
+            [545525.2, 4395667.47]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "BALYA",
+        "neighborhood_village": "GÖKTEPE",
+        "block": "101",
+        "parcel": "461-C",
+        "original_datum": "ED-50",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [545802.38, 4395563.88],
+            [545794.28, 4395561.9],
+            [545791.06, 4395568.96],
+            [545787.37, 4395577.03],
+            [545786.91, 4395578.04],
+            [545790.16, 4395579.14],
+            [545818.18, 4395584.41],
+            [545819.12, 4395575.07],
+            [545804.38, 4395573.49],
+            [545802.38, 4395563.88]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "BİGADİÇ",
+        "neighborhood_village": "ALTINLAR",
+        "block": "109",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [623238.71, 4371819.83],
+            [623247.24, 4371828.36],
+            [623256.04, 4371821.69],
+            [623276.98, 4371826.89],
+            [623282.2, 4371826.58],
+            [623298.15, 4371818.94],
+            [623284.58, 4371813.16],
+            [623240.07, 4371787.31],
+            [623223.68, 4371777.98],
+            [623211.28, 4371799.04],
+            [623227.54, 4371809.03],
+            [623237.27, 4371801.44],
+            [623250.66, 4371810.02],
+            [623238.71, 4371819.83]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "BİGADİÇ",
+        "neighborhood_village": "YAĞCILAR",
+        "block": "120",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [619772.14, 4365557.01],
+            [619784.44, 4365555.82],
+            [619809.94, 4365553.54],
+            [619822.67, 4365552.41],
+            [619830.94, 4365539.17],
+            [619822.18, 4365532.96],
+            [619829.35, 4365513.67],
+            [619843.33, 4365496.29],
+            [619830.45, 4365506.36],
+            [619823.67, 4365512.75],
+            [619821.22, 4365515.99],
+            [619810.93, 4365532.35],
+            [619801.97, 4365541.45],
+            [619796.03, 4365546.66],
+            [619788.57, 4365551.47],
+            [619779.2, 4365555.43],
+            [619772.14, 4365557.01]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "DURSUNBEY",
+        "neighborhood_village": "BOZYOKUŞ",
+        "block": "125",
+        "parcel": "45-A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [382757.99, 4383697.26],
+            [382742.41, 4383695.31],
+            [382738.72, 4383702.43],
+            [382737.28, 4383706.91],
+            [382733.36, 4383708.98],
+            [382715.38, 4383703.59],
+            [382713.63, 4383714.31],
+            [382722.62, 4383720.29],
+            [382732.31, 4383726.73],
+            [382732.14, 4383727.58],
+            [382743.66, 4383734.65],
+            [382762.62, 4383746.28],
+            [382760.7, 4383739.35],
+            [382758.48, 4383726.13],
+            [382756.14, 4383720.43],
+            [382757.99, 4383697.26]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "BALIKESİR",
+        "district": "DURSUNBEY",
+        "neighborhood_village": "MERKEZ TAŞKESİĞİ",
+        "block": "124",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [381385.17, 4386985.88],
+            [381313.88, 4386945.2],
+            [381300.6, 4386941.94],
+            [381295.32, 4386934.9],
+            [381267.17, 4386935.68],
+            [381262.27, 4386963.3],
+            [381273.31, 4386974.46],
+            [381275.75, 4386972.32],
+            [381293.98, 4386990.87],
+            [381286.32, 4386998.02],
+            [381299.81, 4387016.77],
+            [381331.36, 4386995.45],
+            [381361.98, 4387014.94],
+            [381365.29, 4387017.09],
+            [381385.17, 4386985.88]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "BOZKURT",
+        "neighborhood_village": "MERKEZ",
+        "block": "193",
+        "parcel": "47-A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [583293.81, 4647125.99],
+            [583288.02, 4647131.7],
+            [583294.33, 4647138.64],
+            [583303.03, 4647131.36],
+            [583297.47, 4647125.46],
+            [583294.9, 4647127.49],
+            [583293.81, 4647125.99]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "MERKEZ",
+        "neighborhood_village": "YUKARIBATAK",
+        "block": null,
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [577950.36, 4595169.47],
+            [577954.29, 4595168.25],
+            [577957.79, 4595166.68],
+            [577954.4, 4595154.16],
+            [577948.85, 4595156.77],
+            [577950.36, 4595169.47]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "MERKEZ",
+        "neighborhood_village": "YUKARIBATAK",
+        "block": null,
+        "parcel": "C",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [577953.4, 4595196.5],
+            [577958.45, 4595209.3],
+            [577971.96, 4595203.37],
+            [577966.43, 4595190.78],
+            [577953.4, 4595196.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "PINARBAŞI",
+        "neighborhood_village": "ESENTEPE",
+        "block": "101",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [504583.47, 4601586.98],
+            [504458.03, 4601719.62],
+            [504499.8, 4601764.37],
+            [504450.93, 4602031.04],
+            [505348.72, 4602962.3],
+            [505561.76, 4602828.06],
+            [505700.2, 4602823.46],
+            [505579.8, 4602611.9],
+            [505241.21, 4602446.45],
+            [505164.08, 4602392.01],
+            [505013.86, 4602262.81],
+            [504804.18, 4602003.71],
+            [504690.16, 4601835.68],
+            [504620.98, 4601692.81],
+            [504583.47, 4601586.98]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "PINARBAŞI",
+        "neighborhood_village": "HOCALAR",
+        "block": "102",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [499188.47, 4612064.28],
+            [499200.36, 4612055.62],
+            [499191.83, 4612045.62],
+            [499181.02, 4612055.16],
+            [499188.47, 4612064.28]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "PINARBAŞI",
+        "neighborhood_village": "HOCALAR",
+        "block": "102",
+        "parcel": "B",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [499188.47, 4612064.28],
+            [499205.09, 4612060.85],
+            [499200.36, 4612055.62],
+            [499188.47, 4612064.28]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "KASTAMONU",
+        "district": "PINARBAŞI",
+        "neighborhood_village": "HOCALAR",
+        "block": "102",
+        "parcel": "C",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 33",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [499209.62, 4612064.2],
+            [499217.06, 4612061.24],
+            [499203.69, 4612050.62],
+            [499195.63, 4612042.87],
+            [499191.83, 4612045.62],
+            [499200.36, 4612055.62],
+            [499205.09, 4612060.85],
+            [499209.62, 4612064.2]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MANİSA",
+        "district": "YUNUSEMRE",
+        "neighborhood_village": "ŞAMAR",
+        "block": "101",
+        "parcel": "A",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [522495.73, 4281254.3],
+            [522520.02, 4281239.91],
+            [522242.55, 4281009.15],
+            [522189.83, 4281037.54],
+            [522185.47, 4281053.72],
+            [522183.8, 4281085.0],
+            [522204.01, 4281089.52],
+            [522195.0, 4281096.07],
+            [522192.14, 4281125.17],
+            [522193.41, 4281132.01],
+            [522198.11, 4281135.48],
+            [522203.71, 4281148.28],
+            [522211.69, 4281147.56],
+            [522257.47, 4281154.76],
+            [522219.92, 4281183.32],
+            [522212.58, 4281198.23],
+            [522194.69, 4281226.21],
+            [522177.23, 4281224.02],
+            [522165.73, 4281215.67],
+            [522165.26, 4281215.56],
+            [522167.47, 4281210.7],
+            [522162.65, 4281225.42],
+            [522148.09, 4281229.5],
+            [522143.82, 4281229.48],
+            [522143.62, 4281226.87],
+            [522146.3, 4281211.35],
+            [522141.88, 4281216.42],
+            [522138.96, 4281199.83],
+            [522134.22, 4281210.14],
+            [522123.03, 4281221.88],
+            [522107.29, 4281222.08],
+            [522102.48, 4281214.91],
+            [522105.0, 4281187.92],
+            [522107.44, 4281176.45],
+            [522081.99, 4281169.29],
+            [522074.83, 4281165.97],
+            [522043.38, 4281176.53],
+            [522043.83, 4281164.06],
+            [522059.21, 4281179.04],
+            [522078.27, 4281183.7],
+            [522075.88, 4281206.97],
+            [522060.67, 4281209.21],
+            [522058.11, 4281219.91],
+            [522056.74, 4281226.97],
+            [522047.26, 4281230.52],
+            [522048.07, 4281232.4],
+            [522037.85, 4281237.45],
+            [522028.04, 4281240.91],
+            [522024.01, 4281243.11],
+            [522010.78, 4281250.88],
+            [521968.0, 4281256.48],
+            [521956.31, 4281244.39],
+            [521954.68, 4281224.54],
+            [521918.18, 4281210.95],
+            [521934.99, 4281216.0],
+            [521902.6, 4281229.4],
+            [521901.53, 4281207.19],
+            [521907.18, 4281203.15],
+            [521933.83, 4281196.24],
+            [521953.52, 4281154.6],
+            [521964.37, 4281145.7],
+            [521992.6, 4281133.46],
+            [521993.54, 4281121.35],
+            [522017.19, 4281115.71],
+            [522012.62, 4281112.15],
+            [522054.33, 4281092.82],
+            [522057.27, 4281062.96],
+            [522052.28, 4281067.34],
+            [522090.11, 4281053.63],
+            [522092.92, 4281043.55],
+            [522107.1, 4281052.61],
+            [522143.64, 4281048.68],
+            [522157.59, 4281034.34],
+            [522166.24, 4281024.58],
+            [522185.96, 4281022.13],
+            [522236.13, 4281012.9],
+            [522165.49, 4280994.5],
+            [521805.8, 4280945.62],
+            [521767.01, 4280859.61],
+            [521735.12, 4280899.9],
+            [521783.61, 4280941.0],
+            [521809.67, 4281229.06],
+            [521849.73, 4281206.65],
+            [521866.02, 4281198.2],
+            [521879.17, 4281228.37],
+            [521852.51, 4281257.1],
+            [521827.63, 4281344.49],
+            [521813.96, 4281413.71],
+            [521800.32, 4281434.91],
+            [521745.51, 4281445.0],
+            [521742.15, 4281438.06],
+            [521726.49, 4281427.35],
+            [521700.5, 4281422.82],
+            [521689.38, 4281325.42],
+            [521693.89, 4281350.95],
+            [521627.25, 4281305.26],
+            [521602.17, 4281266.77],
+            [521619.56, 4281259.05],
+            [521600.13, 4281268.56],
+            [521598.01, 4281255.41],
+            [521601.4, 4281243.17],
+            [521608.47, 4281228.88],
+            [521618.45, 4281220.38],
+            [521626.43, 4281221.61],
+            [521628.56, 4281224.89],
+            [521625.14, 4281169.51],
+            [521454.59, 4280995.85],
+            [521262.61, 4280975.18],
+            [521182.1, 4281139.91],
+            [521181.28, 4281201.56],
+            [521172.86, 4281167.61],
+            [521159.62, 4281184.67],
+            [521155.8, 4281133.54],
+            [521144.47, 4281154.46],
+            [521120.92, 4281218.35],
+            [521146.03, 4281521.19],
+            [521152.92, 4281516.57],
+            [521156.69, 4281514.44],
+            [521187.91, 4281513.73],
+            [521200.81, 4281505.6],
+            [521202.9, 4281493.0],
+            [521218.63, 4281487.49],
+            [521239.04, 4281456.09],
+            [521245.31, 4281450.12],
+            [521270.74, 4281435.2],
+            [521245.36, 4281387.98],
+            [521249.33, 4281383.13],
+            [521256.83, 4281379.33],
+            [521268.57, 4281372.8],
+            [521260.83, 4281384.39],
+            [521256.85, 4281390.84],
+            [521276.18, 4281394.11],
+            [521288.39, 4281432.71],
+            [521296.45, 4281426.98],
+            [521306.34, 4281420.61],
+            [521336.12, 4281428.4],
+            [521346.47, 4281421.47],
+            [521345.1, 4281421.17],
+            [521350.08, 4281355.78],
+            [521367.12, 4281394.22],
+            [521378.57, 4281398.66],
+            [521393.03, 4281395.96],
+            [521400.53, 4281387.04],
+            [521389.73, 4281383.06],
+            [521391.71, 4281368.58],
+            [521414.9, 4281349.84],
+            [521430.52, 4281325.94],
+            [521458.01, 4281315.61],
+            [521484.96, 4281311.91],
+            [521490.95, 4281295.6],
+            [521516.92, 4281297.75],
+            [521512.15, 4281362.58],
+            [521540.0, 4281368.8],
+            [521524.93, 4281416.53],
+            [521514.67, 4281448.16],
+            [521511.1, 4281461.36],
+            [521500.71, 4281470.31],
+            [521495.35, 4281473.67],
+            [521468.06, 4281486.88],
+            [521463.31, 4281499.92],
+            [521510.45, 4281540.33],
+            [521537.63, 4281544.99],
+            [521539.28, 4281557.84],
+            [521552.98, 4281565.79],
+            [521568.09, 4281595.54],
+            [521565.53, 4281600.71],
+            [521555.44, 4281617.02],
+            [521551.84, 4281631.15],
+            [521563.32, 4281639.48],
+            [521579.15, 4281654.9],
+            [521588.97, 4281664.33],
+            [521588.04, 4281674.1],
+            [521687.4, 4281683.49],
+            [521690.63, 4281716.0],
+            [521695.76, 4281711.55],
+            [521700.4, 4281701.3],
+            [521703.98, 4281694.41],
+            [521713.28, 4281693.79],
+            [521732.57, 4281698.04],
+            [521749.66, 4281710.85],
+            [521760.07, 4281707.0],
+            [521764.48, 4281722.17],
+            [521767.54, 4281737.35],
+            [521761.75, 4281749.02],
+            [521752.58, 4281749.28],
+            [521723.52, 4281746.84],
+            [521718.48, 4281778.91],
+            [521715.91, 4281790.11],
+            [521709.05, 4281794.89],
+            [521813.32, 4281803.04],
+            [521926.65, 4281778.14],
+            [522040.13, 4281775.09],
+            [522062.65, 4281713.29],
+            [522072.62, 4281695.52],
+            [522090.88, 4281678.7],
+            [522099.6, 4281637.34],
+            [522100.57, 4281605.76],
+            [522124.29, 4281589.41],
+            [522178.16, 4281542.36],
+            [522290.63, 4281456.04],
+            [522400.01, 4281393.67],
+            [522068.94, 4281437.31],
+            [522065.56, 4281283.43],
+            [522078.07, 4281265.53],
+            [522107.93, 4281264.78],
+            [522110.46, 4281259.52],
+            [522117.89, 4281264.31],
+            [522121.01, 4281285.23],
+            [522111.88, 4281280.37],
+            [522106.56, 4281288.5],
+            [522087.85, 4281297.22],
+            [522072.61, 4281304.12],
+            [522073.01, 4281297.09],
+            [522252.69, 4281295.93],
+            [522218.88, 4281110.15],
+            [522210.88, 4281115.4],
+            [522216.32, 4281102.75],
+            [522237.63, 4281087.39],
+            [522238.33, 4280977.57],
+            [522243.12, 4281070.26],
+            [522260.85, 4281063.77],
+            [522271.09, 4281005.46],
+            [522265.26, 4281080.68],
+            [522275.54, 4281032.3],
+            [521473.41, 4281106.59],
+            [521484.6, 4281261.78],
+            [521470.56, 4281275.77],
+            [521456.98, 4281289.21],
+            [522495.73, 4281276.75]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MANİSA",
+        "district": "YUNUSEMRE",
+        "neighborhood_village": "YAĞCILAR",
+        "block": "A",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 27",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [525748.93, 4283182.54],
+            [525848.96, 4283047.54],
+            [525886.0, 4282991.24],
+            [525893.72, 4282947.74],
+            [525905.74, 4282913.74],
+            [525913.16, 4282896.5],
+            [525919.62, 4282886.55],
+            [525925.76, 4282879.86],
+            [525933.21, 4282875.81],
+            [525934.75, 4282868.79],
+            [525925.32, 4282873.07],
+            [525916.11, 4282880.63],
+            [525906.75, 4282766.31],
+            [525841.9, 4282720.47],
+            [525818.77, 4282704.12],
+            [525810.36, 4282698.18],
+            [525800.35, 4282691.1],
+            [525717.82, 4282632.77],
+            [525667.27, 4282642.67],
+            [525676.96, 4282657.2],
+            [525698.13, 4282712.79],
+            [525672.99, 4282761.75],
+            [525627.99, 4282789.55],
+            [525609.46, 4282839.84],
+            [525609.46, 4282899.39],
+            [525560.49, 4282928.51],
+            [525493.0, 4282915.27],
+            [525457.27, 4282931.16],
+            [525449.32, 4282976.15],
+            [525457.27, 4283051.59],
+            [525482.41, 4283087.32],
+            [525450.57, 4283152.69],
+            [525468.62, 4283167.6],
+            [525506.99, 4283190.56],
+            [525579.11, 4283242.9],
+            [525612.67, 4283271.65],
+            [525665.14, 4283281.0],
+            [525748.93, 4283182.54]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MUĞLA",
+        "district": "FETHİYE",
+        "neighborhood_village": "ELDİREK",
+        "block": "1",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [427689.68, 4060637.04],
+            [427714.08, 4060602.39],
+            [427689.47, 4060587.75],
+            [427689.68, 4060637.04]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MUĞLA",
+        "district": "FETHİYE",
+        "neighborhood_village": "ELDİREK",
+        "block": "2",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428198.42, 4061312.61],
+            [428218.95, 4061326.51],
+            [428222.55, 4061284.34],
+            [428200.06, 4061290.34],
+            [428198.42, 4061312.61]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "MUĞLA",
+        "district": "FETHİYE",
+        "neighborhood_village": "ELDİREK",
+        "block": "3",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 30",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [428174.98, 4061244.48],
+            [428182.52, 4061237.82],
+            [428165.19, 4061256.61],
+            [428165.05, 4061261.9],
+            [428209.81, 4061228.41],
+            [428210.26, 4061253.58],
+            [428174.98, 4061244.48]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "ATAKUM",
+        "neighborhood_village": "Atakum",
+        "block": "A",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [525907.21, 4576493.25],
+            [525916.87, 4576488.9],
+            [525910.63, 4576475.63],
+            [525919.2, 4576471.54],
+            [525919.95, 4576473.06],
+            [525929.01, 4576468.6],
+            [525930.25, 4576468.23],
+            [525914.8, 4576437.45],
+            [525887.24, 4576452.98],
+            [525907.21, 4576493.25]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "ATAKUM",
+        "neighborhood_village": "Atakum",
+        "block": "B",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [525878.23, 4576516.41],
+            [525880.31, 4576515.28],
+            [525873.85, 4576503.42],
+            [525859.62, 4576509.32],
+            [525878.23, 4576516.41]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "ATAKUM",
+        "neighborhood_village": "Atakum",
+        "block": "C",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [525773.11, 4576488.71],
+            [525776.57, 4576470.07],
+            [525776.2, 4576461.54],
+            [525764.5, 4576458.97],
+            [525757.58, 4576465.81],
+            [525773.11, 4576488.71]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "ATAKUM",
+        "neighborhood_village": "Atakum",
+        "block": "D",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [525872.8, 4576425.54],
+            [525902.01, 4576411.97],
+            [525894.96, 4576397.93],
+            [525878.76, 4576406.06],
+            [525876.32, 4576401.61],
+            [525862.99, 4576406.27],
+            [525872.8, 4576425.54]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SAMSUN",
+        "district": "BAFRA",
+        "neighborhood_village": "IĞDIR",
+        "block": "A",
+        "parcel": null,
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [474956.16, 4582603.06],
+            [474985.63, 4582614.69],
+            [475008.64, 4582615.73],
+            [474997.69, 4582522.0],
+            [474940.4, 4582503.94],
+            [474931.81, 4582556.43],
+            [474956.16, 4582603.06]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SİNOP",
+        "district": "ERFELEK",
+        "neighborhood_village": "EMİRHALİL",
+        "block": "101",
+        "parcel": "6",
+        "original_datum": "ITRF-96",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [410802.36, 4634845.32],
+            [410802.56, 4634827.21],
+            [410787.29, 4634848.96],
+            [410797.37, 4634872.39],
+            [410802.36, 4634845.32]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SİVAS",
+        "district": "YILDIZELİ",
+        "neighborhood_village": "KARŞIYAKA",
+        "block": "A",
+        "parcel": null,
+        "original_datum": "ED-50",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [547375.79, 4421199.08],
+            [547324.72, 4421249.17],
+            [547323.98, 4421254.91],
+            [547323.87, 4421263.28],
+            [547324.54, 4421269.56],
+            [547326.36, 4421277.52],
+            [547330.14, 4421287.14],
+            [547333.29, 4421292.75],
+            [547340.47, 4421302.03],
+            [547388.5, 4421321.35],
+            [547393.53, 4421320.88],
+            [547390.99, 4421293.32],
+            [547388.23, 4421246.39],
+            [547375.79, 4421199.08]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "SİVAS",
+        "district": "YILDIZELİ",
+        "neighborhood_village": "KARŞIYAKA",
+        "block": "B",
+        "parcel": null,
+        "original_datum": "ED-50",
+        "original_projection": "UTM 3 derece, D.O.M.: 36",
+        "coordinate_note": "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [547530.46, 4421298.36],
+            [547535.03, 4421309.37],
+            [547553.42, 4421302.44],
+            [547540.73, 4421273.78],
+            [547538.34, 4421273.85],
+            [547540.98, 4421296.45],
+            [547530.46, 4421298.36]
+          ]
+        ]
+      }
+    }
+  ]
+}

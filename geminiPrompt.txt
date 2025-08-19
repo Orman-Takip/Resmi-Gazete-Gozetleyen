@@ -1,0 +1,247 @@
+**TASK:** Analyze the specified PDF file, extract the geographic boundary data for *all* areas designated to be removed from forest boundaries within it, and format the result as a single GeoJSON `FeatureCollection` object. 
+
+
+**INPUT:** The PDF file is provided as an attachment or accessible to you. This file contains the Turkish Presidential Decree number (e.g 9643), dated (e.g March 20, 2025), detailing the boundaries and coordinates of areas removed from forest limits in various provinces. 
+
+
+
+**REQUIRED EXTRACTIONS:** 
+
+For each distinct area defined within the PDF, extract the following information completely: 
+
+1.  **Location Information:** The Province (İl), District (İlçe), and Village/Neighborhood (Köy/Mahalle) names where the area is located (Found with labels like "İli:", "İlçesi:", "Köy/Mahalle:" in the text). 
+
+2.  **Area Identifiers:** The Block (Ada) and Parcel (Parsel) numbers/codes (Usually specified in text or tables under "Ada", "Parsel" headings). 
+
+3.  **Boundary Point Sequence:** The ordered list of point numbers (Noktalar) that define the area's boundary polygon (Typically given as comma-separated numbers or codes under the "Noktalar" heading, e.g., "1, 2, 3, 4" or "A/1, A/2, ..."). 
+
+4.  **Coordinate System:** The original Datum (e.g., ITRF-96, ED-50), Projection (e.g., UTM 3 derece), and Central Meridian (D.O.M. / Dilim Orta Meridyeni) information specified for the area (Found with labels like "Datum:", "Projeksiyon:", "Dilim:" in the text). 
+
+5.  **Point Coordinates:** The Y and X coordinate values corresponding to each point number (Nokta No) in the boundary point sequence list (Usually found in tables with "Nokta No", "Y", "X" headers). The 'Kroki' (maps) are visual references; coordinates must be extracted from the tables. 
+
+
+
+**OUTPUT FORMAT:** 
+
+Generate a single GeoJSON `FeatureCollection` object containing all extracted areas. 
+
+* Each area within the `FeatureCollection` must be represented as a GeoJSON `Feature` object. 
+
+* Each `Feature` object must have the following structure: 
+
+    * `type`: "Feature" 
+
+    * `properties`: An object containing the following keys: 
+
+        * `province`: Extracted province name (string). 
+
+        * `district`: Extracted district name (string). 
+
+        * `neighborhood_village`: Extracted village/neighborhood name (string). 
+
+        * `block`: Extracted block number/code (string). 
+
+        * `parcel`: Extracted parcel number/code (string). 
+
+        * `original_datum`: Extracted Datum information (string). Only write datum value. Do not add additional comments or infos. 
+
+        * `original_projection`: Extracted Projection and Central Meridian information (string). 
+
+        * `final_projection`: Extracted Projection and Central Meridian information (int). It should only contain values of the projection’s integer value. 
+
+        * `coordinate_note`: A string containing the text: "Coordinates are in [Y, X] order and represent the original projected values. Not WGS84." 
+
+    * `geometry`: An object with the following structure: 
+
+        * `type`: "Polygon" 
+
+        * `coordinates`: An array containing *one* element (`[]`). This element is an array holding the ordered list of coordinate pairs (`[Y, X]`) defining the polygon's vertices. 
+
+            * **IMPORTANT:** The coordinate pairs must be the original **`[Y, X]`** values (assuming Easting, Northing order) as extracted from the tables in the PDF. **DO NOT convert to WGS84 (latitude, longitude).** 
+
+            * The order of coordinates must follow the sequence extracted from the "Noktalar" list for the respective area. 
+
+            * The **first and last coordinate pairs in the list must be identical** to ensure the polygon is closed. (Append the first point to the end again if necessary). 
+
+
+
+**ADDITIONAL INSTRUCTIONS:** 
+
+* Ensure you process *all* defined areas present in the PDF. Do not skip any area. 
+
+* If essential information for an area (e.g., coordinate table, point list) is missing or unreadable in the PDF, note this issue within the `properties` of the feature, but still attempt to create a `Feature` with as much extracted information as possible. 
+
+* Ensure the output is valid GeoJSON. 
+
+* If polygon contains inner polygon as exclusion do not forget the adjust polygon structure.
+
+* If you can not find the projection value from the string you can check the given css content below. (İL,3˚ DOM)
+
+İL,3˚ DOM,ITRF96 (EPSG),ED50 (EPSG)
+
+ADANA,36,7934,2322
+
+ADIYAMAN,39,7935,2323
+
+AFYON,30,7932,2320
+
+AGRI,42,7936,2324
+
+AKSARAY,33,7933,2321
+
+AMASYA,36,7934,2322
+
+ANKARA,33,7933,2321
+
+ANTALYA,30,7932,2320
+
+ARDAHAN,42,7936,2324
+
+ARTVIN,42,7936,2324
+
+AYDIN,27,7931,2319
+
+BALIKESIR,27,7931,2319
+
+BARTIN,33,7933,2321
+
+BATMAN,42,7936,2324
+
+BAYBURT,39,7935,2323
+
+BILECIK,30,7932,2320
+
+BINGÖL,39,7935,2323
+
+BITLIS,42,7936,2324
+
+BOLU,33,7933,2321
+
+BURDUR,30,7932,2320
+
+BURSA,30,7932,2320
+
+ÇANAKKALE,27,7931,2319
+
+ÇANKIRI,33,7933,2321
+
+ÇORUM,36,7934,2322
+
+DENIZLI,30,7932,2320
+
+DIYARBAKIR,39,7935,2323
+
+DÜZCE,30,7932,2320
+
+EDIRNE,27,7931,2319
+
+ELAZIG,39,7935,2323
+
+ERZINCAN,39,7935,2323
+
+ERZURUM,42,7936,2324
+
+ESKISEHIR,30,7932,2320
+
+GAZIANTEP,36,7934,2322
+
+GIRESUN,39,7935,2323
+
+GÜMÜSHANE,39,7935,2323
+
+HAKKARI,45,7937,2325
+
+HATAY,36,7934,2322
+
+IGDIR,45,7937,2325
+
+ISPARTA,30,7932,2320
+
+ISTANBUL,30,7932,2320
+
+IZMIR,27,7931,2319
+
+KAHRAMANMARAS,36,7934,2322
+
+MARAS,36,7934,2322
+
+K.MARAS,36,7934,2322
+
+KARABÜK,33,7933,2321
+
+KARAMAN,33,7933,2321
+
+KARS,42,7936,2324
+
+KASTAMONU,33,7933,2321
+
+KAYSERI,36,7934,2322
+
+KIRIKKALE,33,7933,2321
+
+KIRKLARELI,27,7931,2319
+
+KIRSEHIR,33,7933,2321
+
+KILIS,36,7934,2322
+
+KOCAELI,30,7932,2320
+
+KONYA,33,7933,2321
+
+KUTAHYA,30,7932,2320
+
+MALATYA,39,7935,2323
+
+MANISA,27,7931,2319
+
+MARDIN,42,7936,2324
+
+MERSIN,36,7934,2322
+
+MUGLA,27,7932,2319
+
+MUS,42,7936,2324
+
+NEVSEHIR,36,7934,2322
+
+NIGDE,36,7934,2322
+
+ORDU,39,7935,2323
+
+OSMANIYE,36,7934,2322
+
+RIZE,42,7936,2324
+
+SAKARYA,30,7932,2320
+
+SAMSUN,36,7934,2322
+
+SIIRT,42,7936,2324
+
+SINOP,36,7934,2322
+
+SIVAS,36,7934,2322
+
+SANLIURFA,39,7935,2323
+
+SIRNAK,42,7936,2324
+
+TEKIRDAG,27,7931,2319
+
+TOKAT,36,7934,2322
+
+TRABZON,39,7935,2323
+
+TUNCELI,39,7935,2323
+
+USAK,30,7932,2320
+
+VAN,42,7936,2324
+
+YALOVA,30,7932,2320
+
+YOZGAT,36,7934,2322
+
+ZONGULDAK,33,7933,2321
+
