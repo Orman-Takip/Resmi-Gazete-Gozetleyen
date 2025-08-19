@@ -15,6 +15,10 @@ Bu proje aşağıdaki konularda kapsamlı bir çözüm sunmaktadır:
 
 "Resmi Gazete Gözetleyen" adı, Türkiye'nin resmi gazetesinde yayınlanan tapu kayıt verilerini izleme ve işleme temel işlevini belirtmektedir.
 
+## Örnek Akış
+
+https://github.com/user-attachments/assets/39bc60aa-72ed-42af-9541-aeb13df06b03
+
 ## 🛠 Temel Yetenekler ve İç Araçlar
 
 ### 1. Koordinat Dönüşüm Motoru (`index.js`)
